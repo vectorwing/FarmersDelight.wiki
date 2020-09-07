@@ -25,10 +25,12 @@ Alternatively, you could try navigating the ocean; rumor has it that ancient shi
 
 Once you find a place to settle down and pack your belongings, you might already have some farm plots growing, and some livestock corralled nearby. To start combining your ingredients into more palatable and fulfilling foods, you'll need to dig a bit of clay and gather some iron to craft up a Cooking Pot.
 
+![Camping Out](https://i.imgur.com/i0kj8RZ.png)
+
 The **Cooking Pot** is a workstation where you can both prepare and store a large amount of meals. When placed above any suitable heat source (campfire, open flames, lava, a stove etc.), it will start bubbling, indicating it's ready to cook.
 
 You can put up to six ingredients inside a pot. If they match, the pot will start cooking them up into a meal. Most meals need a container to be served on, such as Bowls; the result slot will tell you which one to use. Simply add the container on the corresponding slot, or right-click the pot with it, to take a serving!
 
 ![Cooking Pot Interface](https://i.imgur.com/sttwEKi.png)
 
-Meals tend to be quite large, so they don't stack up as high. If you're not going to eat them all right away, you can just mine the whole pot and take it with you! Cooking Pots can hold 64 servings of any meal with a container, regardless of their maximum stack. Stack up on Rabbit Stew and go exploring!
+Meals tend to be quite large, so they don't stack up as high. If you're not going to eat them all right away, you can just mine the whole pot and take it with you! Cooking Pots can hold 64 servings of any meal with a container, regardless of their maximum stack. Load up on Rabbit Stew, take a bowl with you, and go exploring!
