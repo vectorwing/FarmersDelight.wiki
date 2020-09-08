@@ -4,4 +4,4 @@
 - [[Getting Started|Getting Started]]
 
 ### Customization
-(coming soon)
+- [[Custom Recipe: Cooking|Custom-Recipe:-Cooking]]
