@@ -1,3 +1,5 @@
+The **Cooking Pot** is similar to a Furnace, but with six slots for ingredients and one for a container. If you're converting a normal crafting recipe for a bowl food into a cooking recipe, keep in mind that the bowl should ideally **not** be an ingredient, but rather the container, as documented below.
+
 ## Template
 
 ```
