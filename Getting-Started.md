@@ -1,10 +1,16 @@
+## Introduction
+Welcome to the starter guide!
+
 **Farmer's Delight** is a mod that expands upon farming and cooking in Minecraft.
 
-It introduces a lightweight selection of new meals to prepare using familiar ingredients and a few newly-added ones, as well as a few tools to aid you with farming, exploration and automation.
+It introduces a collection of cooking workstations, a lightweight selection of new meals to prepare using familiar ingredients and newly-added ones, and a few tools to aid you with farming, exploration and automation.
 
-Since the mod is relatively simple, it has no in-game guidebook to craft. Instead, the **Advancements** are written in a way to guide new players on which steps to take next. Don't be afraid to experiment with items and blocks - they may hide features not detailed anywhere else!
+Since the mod is relatively simple, it has no in-game guidebook to craft. Instead, the **Advancements** are written in a way to guide new players on which steps to take next. By default, you can press **(L)** to open the Advancements screen.
 
-Keep in mind this guide, and any others, assume you're running a default version of the mod. Modpacks might have some elements tweaked (configs, recipes and such), so things might differ in your case.
+Don't be afraid to experiment with items and blocks on your own - they may hide features not detailed here!
+
+## Before you begin
+If you're arriving here from a **modpack**, just keep in mind: this guide, and any others in this wiki, assume you're running a default version of the mod. Modpacks might have some elements tweaked (configs, recipes and such), so things might differ in your case.
 
 ## First steps
 
@@ -21,11 +27,11 @@ When exploring, keep an eye out for certain flowering plants. All crops, from bo
 
 If you can't seem to find these elusive plants anywhere, you can always resort to visiting a local Village. The residents might have some leftover seeds and produce to offer you.
 
-Alternatively, you could try navigating the ocean; rumor has it that ancient shipwrecks used to haul vegetables in their cargo before they sunk...
+Alternatively, you could try navigating the ocean! Rumor has it that ancient shipwrecks used to haul vegetables in their cargo before they sunk...
 
 ## Your first meal
 
-Once you find a place to settle down and pack your belongings, you might already have some farm plots growing, and some livestock corralled nearby. To start combining your ingredients into more palatable and fulfilling foods, you'll need to dig a bit of clay and gather some iron to craft up a Cooking Pot.
+Once you find a place to settle down and pack your belongings, you might already have some farm plots growing, and some livestock corralled nearby. To start combining your ingredients into more palatable and fulfilling foods, you'll need to craft a Cooking Pot. By default, it should take you a handful of bricks and iron ingots, as well as a large wooden spoon (shovel).
 
 ![Camping Out](https://i.imgur.com/i0kj8RZ.png)
 
@@ -35,4 +41,8 @@ You can put up to six ingredients inside a pot. If they match, the pot will star
 
 ![Cooking Pot Interface](https://i.imgur.com/sttwEKi.png)
 
-Meals tend to be quite large, so they don't stack up as high. If you're not going to eat them all right away, you can just mine the whole pot and take it with you! Cooking Pots can hold 64 servings of any meal with a container, regardless of their maximum stack limit. Load up on some Rabbit Stew, take a bowl with you, and go exploring!
+Meals tend to be quite large, so they don't stack up as high in your inventory. If you're not going to eat them all right away, you can just mine the whole pot and take it with you! Cooking Pots can hold 64 servings of any meal with a container, regardless of their maximum stack limit.
+
+![A Cooking Pot loaded with some meals](https://i.imgur.com/2N4PMBp.png)
+
+By this point, you should be all set. Keep an eye out for ingredients that you might have ignored before, such as Eggs, Mushrooms or Beetroots, as they are now essential parts of certain recipes. Hopefully this mod will get you farming a little bit of everything, to try out new dishes!
