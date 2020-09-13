@@ -4,4 +4,4 @@
 - [[Getting Started|Getting Started]]
 
 ### Customization
-- [[Custom Recipe: Cooking|Custom-Recipe:-Cooking]]
+- [[Integration: Cooking Pot|Integration:-Cooking-Pot]]
