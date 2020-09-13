@@ -8,7 +8,7 @@ It has six (6) **ingredient slots** available, meaning a recipe that employs a f
 
 When converting a crafted meal to the Cooking Pot, keep in mind it has a **container slot** for retrieving the meal. Ideally, bowls and bottles are not an ingredient, but rather a key to take the meal out. If the item specifies no container anywhere, it will instead drop to the **output slot** (normal slot under pot-shaped slot), and become retrievable.
 
-Meals stored into the pot-shaped slot will stay inside the pot when it's mined, allowing players to carry up to **64 servings** around with them, **regardless of the item's maximum stack size**. This is the primary advantage of the pot, so keep this in mind before adding recipes.
+Meals stored into the pot-shaped slot will stay inside the pot when it's mined, allowing players to carry up to **64 servings** around with them, **regardless of the item's maximum stack size**. This is the primary advantage of the pot, so keep this in mind before adding recipes intended to be harder to stack.
 
 ## SoupItem
 
