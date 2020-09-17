@@ -29,6 +29,20 @@ If you can't seem to find these elusive plants anywhere, you can always resort t
 
 Alternatively, you could try navigating the ocean! Rumor has it that ancient shipwrecks used to haul vegetables in their cargo before they sunk...
 
+## Exploring the land
+
+If you made yourself a Knife and stabbed some grass, chances are you have a bit of Straw on your hands.
+
+**Straw** is a staple material for both building and composting. It can be woven and bundled into a variety of blocks and items, but for now, you might want to spend your stock crafting some Ropes.
+
+![Learning the Ropes](https://i.imgur.com/6mHXk53.png)
+
+**Ropes** are essentially deployable ladders. When you place one, right-clicking it with more rope will extend it downwards, allowing you to quickly form a vertical route down a ravine or cavern, or to climb a tall tree.
+
+You can also craft Ropes into a a few goodies:
+* **Safety Nets** will fully break your fall with a gentle bounce, preventing fall damage. Make sure to extend a wide net!
+* **Leads!** At a cheaper recipe, you can now corral animals more easily, in preparation for husbandry and cooking.
+
 ## Your first meal
 
 Once you find a place to settle down and pack your belongings, you might already have some farm plots growing, and some livestock corralled nearby. To start combining your ingredients into more palatable and fulfilling foods, you'll need to craft a Cooking Pot. By default, it should take you a handful of bricks and iron ingots, as well as a large wooden spoon (shovel).
