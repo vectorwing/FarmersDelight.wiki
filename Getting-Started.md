@@ -37,9 +37,9 @@ If you made yourself a Knife and stabbed some grass, chances are you have a bit 
 
 ![Learning the Ropes](https://i.imgur.com/6mHXk53.png)
 
-**Ropes** are essentially deployable ladders. When you place one, right-clicking it with more rope will extend it downwards, allowing you to quickly form a vertical route down a ravine or cavern, or to climb a tall tree.
+**Ropes** are essentially deployable ladders. When you place one, right-clicking it with more rope will extend it downwards, allowing you to quickly form a vertical route down a ravine, traverse steep caves faster, climb a tree etc.
 
-You can also craft Ropes into a a few goodies:
+You can also use Ropes to craft a few goodies:
 * **Safety Nets** will fully break your fall with a gentle bounce, preventing fall damage. Make sure to extend a wide net!
 * **Leads!** At a cheaper recipe, you can now corral animals more easily, in preparation for husbandry and cooking.
 
