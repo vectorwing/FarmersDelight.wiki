@@ -18,7 +18,7 @@ Upon starting a fresh new world, you might not be able to craft proper meals rig
 
 **Knives** are a new category of tools, used for scavenging resources from fauna and flora:
 - Any animals you slay using a Knife are guaranteed to drop secondary items, such as Leather and Feathers.
-- Tall Grass cut with a Knife will occasionally yield **Straw**, a firm fiber useful for things such as Ropes and Safety Nets.
+- Grassy plants (grass, wheat, rice etc) cut with a Knife will occasionally yield **Straw**, a firm and useful fiber;
 - Later on, they are also useful for cutting and portioning ingredients when preparing meals.
 
 When exploring, keep an eye out for certain flowering plants. All crops, from both this mod and vanilla, now spawn in nature as **Wild Patches**. These wild variants are rather rough, and not very suitable for eating, so you'll only be able to forage one sample or seed out of them. However, this might be more than enough to kickstart a humble farm once you settle down somewhere.
@@ -33,7 +33,7 @@ Alternatively, you could try navigating the ocean! Rumor has it that ancient shi
 
 If you made yourself a Knife and stabbed some grass, chances are you have a bit of Straw on your hands.
 
-**Straw** is a staple material for both building and composting. It can be woven and bundled into a variety of blocks and items, but for now, you might want to spend your stock crafting some Ropes.
+**Straw** is a staple material for both building and composting. It can be woven and bundled into a variety of blocks and items, but for now, you might want to spend your stock crafting some Ropes. You can get Straw more easily by using a Knife to harvest Wheat and Rice, as well.
 
 ![Learning the Ropes](https://i.imgur.com/6mHXk53.png)
 
