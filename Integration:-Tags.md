@@ -1,0 +1,30 @@
+Farmer's Delight employs a list of [tags](https://mcforge.readthedocs.io/en/latest/utilities/tags/) to determine recipe and gameplay compatibility.
+
+Below you'll find more details on each one, as of version **0.2.3** of the mod.
+
+## Forge tags
+
+Tags under the `forge` namespace are used on recipes, for cross-mod compatibility. Most of them are **not** official, but are used on other mods!
+
+You can find all of them [clicking here!](https://github.com/vectorwing/FarmersDelight/tree/1.15.2/src/generated/resources/data/forge/tags/items)
+
+### Item
+- `tools/axes`, `tools/pickaxes` and `tools/knives` - These tags are currently employed to detect tools usable in the Cutting Board to process recipes. This is a temporary solution, and ToolType detection is being studied for future updates.
+- WIP
+
+## Mod tags
+
+Tags under the `farmersdelight` namespace are used to dictate gameplay interactions, for the most part.
+
+You can find all of them [clicking here!](https://github.com/vectorwing/FarmersDelight/tree/1.15.2/src/generated/resources/data/farmersdelight/tags)
+
+### Block
+- `heat_sources` - Blocks in this tag emit enough heat to warm up a Cooking Pot to a boiling point, allowing it to cook meals.
+- `tray_heat_sources` - Blocks in this tag are also included in `heat_sources` by default, but will display a metal tray to support the Cooking Pot above them. Such blocks may not be solid, or are too short to reach the pot's bottom, such as the Campfire.
+- `compost_activators` - Blocks in this tag will slightly accelerate the decomposition of Organic Compost, if placed adjacent to it in a 3x3x2 area.
+
+### Item
+- `tools/knives` - An alternate tag for knives separated from the equivalent Forge tag. For now, it only determines items that can cut slices from pies by right-clicking their blocks, but this may change in the future.
+- `straw_harvesters` - Items in this tag will be able to retrieve **Straw** when harvesting grassy plants or crops. By default, all `farmersdelight:tools/knives` are included here. This allows other knives, or even tools such as hoes or sickles, to be introduced for straw farming.
+- `comfort_foods` - Items included here will grant 5 minutes of the **Comfort** buff when consumed. If you'd like one of your stews or meals to give this effect, just add it here! Effect length customization is being considered for future updates.
+- `wolf_prey` - Items included in this tag drop from animals targeted by wolves when they hunt. By default, this includes Sheep, Rabbit and Chicken. They are used to prepare **Dog Food** in a Cooking Pot.
