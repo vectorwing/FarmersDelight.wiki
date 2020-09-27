@@ -5,3 +5,4 @@
 
 ### Customization
 - [[Integration: Cooking Pot|Integration:-Cooking-Pot]]
+- [[Integration: Tags|Integration:-Tags]]
