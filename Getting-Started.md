@@ -1,9 +1,9 @@
 ## Introduction
 Welcome to the starter guide!
 
-**Farmer's Delight** is a mod that expands upon farming and cooking in Minecraft.
+**Farmer's Delight** is a mod that gently expands upon farming and cooking in Minecraft.
 
-It introduces a collection of cooking workstations, a lightweight selection of new meals to prepare using familiar ingredients and newly-added ones, and a few tools to aid you with farming, exploration and automation.
+It introduces a collection of rustic tools and workstations, a handful of useful crops and plenty of hearty meals to prepare. The goal is to put the spotlight on items often overlooked by players, giving them more purpose. Hopefully this mod will have you farming a little bit of everything!
 
 Since the mod is relatively simple, it has no in-game guidebook to craft. Instead, the **Advancements** are written in a way to guide new players on which steps to take next. By default, you can press **(L)** to open the Advancements screen.
 
