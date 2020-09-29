@@ -1,3 +1,29 @@
-Welcome to the Farmer's Delight wiki!
+Welcome to the **Farmer's Delight** wiki!
 
-This is a work-in-progress wiki for the mod, including references, guides and modpack-related tutorials. Since the mod is still under development, pages will be added slowly, as features solidify and get polished for a release.
+This is a work-in-progress wiki for the mod, including references, guides and modpack-related integrations. Since the mod is still under development, pages will be added slowly, as features solidify and get polished for a release.
+
+## Disclaimer
+
+This wiki, unless otherwise stated, always refers to the latest version of the mod (as of now, version **0.2.3**). If you're arriving from an earlier version, or from a modpack, keep in mind details may have changed since then, or customized to a different form of gameplay.
+
+## Contributing
+
+If you'd like to contribute to the project, here's some info to help you out!
+
+### Translations
+
+We're always looking to translate the mod to different languages! As it's still under development, things may change or be incremented rapidly, meaning translations may not always be able to keep up. Regardless, any effort is appreciated! It's an honor to receive translations, and if you need any help regarding naming and phrasing context, feel free to drop a PR or a message!
+
+Current languages:
+* **en-US** - Default with every release
+* **pt-BR** - Default with every release (but feel free to suggest improvements!)
+* **zh-CN** - In progress (Credits to WuzgXY-GitHub and TUsama!)
+* **de-DE** - In progress (Credits to SebastianD334!)
+
+### Development
+
+If you'd like to help tackle issues or suggest improvements to the existing codebase, feel free to open a PR! Coding feedback is very appreciated. Currently, development is done on `1.15.2` first, and ported to `1.16.1` later.
+
+### Wiki Editing
+
+This wiki is as WIP as the mod itself, so things are very subject to change on both ends. I'm planning to write pages about the mod's blocks and items in the future, but if you'd like to try your hand at it currently, send me a message!
