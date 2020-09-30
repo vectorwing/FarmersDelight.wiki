@@ -8,6 +8,8 @@ Comfort makes players immune to cold (**Slowness**) and sickness (**Hunger** and
 
 The effect represents the warm feeling of wintry foods, which are often given to sick people to help them recover, as it's usually easier on the stomach and full of nutrients.
 
+Comfort can be given by external food items by adding them to the `comfort_foods` tag. Currently, the tag includes vanilla bowl foods, so make sure to give them a shot!
+
 ## Nourished
 
 When consuming **plated (large) meals**, players will be given the **Nourished** effect for a varying amount of time.
