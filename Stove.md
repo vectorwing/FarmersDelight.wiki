@@ -6,6 +6,6 @@ To add items to its grill, simply right-click the Stove when it has no objects b
 
 Stoves can hold six (6) items on its grill, and will gently pop cooked outputs above its surface, instead of throwing them around.
 
-If the middle of the Stove's grill is obstructed by any block, such as a closed Trapdoor or a Cooking Pot, all foods on the grill will be flung away, and the Stove will be blocked from receiving ingredients until the obstruction is removed.
+If the middle of the Stove's grill is obstructed by any block, such as a closed Trapdoor or a Cooking Pot, all foods on the grill will be flung away, and the Stove will be unable to receive ingredients until the obstruction is removed.
 
 Stoves can be put out using shovels or buckets of water, and reignited with Flint and Steel.
