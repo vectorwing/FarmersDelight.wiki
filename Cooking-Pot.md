@@ -14,7 +14,7 @@ In order to prepare meals, the pot must be heated by the block underneath. This 
 
 The Cooking Pot has an interface similar to a Crafting Table, with a few key differences. It has six (6) slots to add ingredients, and one (1) slot to add containers. Prepared meals will appear into the pot-shaped slot, where they're stored until a suitable container is inserted, taking one serving from the pot. If the prepared meal lacks a container, it will drop straight to output.
 
-Meals that require a container will be held inside the pot, stacking up to 64 servings regardless of the item's maximum stack limit. The pot can be mined, carried and placed back down, keeping all stored meals inside, similar to a Shulker Box. This allows players to carry a large amount of foods that would otherwise occupy too much space in their inventory, such as Mushroom Stew.
+Meals that require a container will be held inside the pot, stacking up to **64 servings** regardless of the item's maximum stack limit. The pot can be mined, carried and placed back down, keeping all stored meals inside, similar to a Shulker Box; however, all other slots will drop their contents when the pot is mined. This allows players to carry a large amount of foods that would otherwise occupy too much space in their inventory, such as Mushroom Stew.
 
 Players can take servings by either adding containers through the Cooking Pot's interface, or right-clicking the pot directly with a valid container.
 
