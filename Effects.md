@@ -6,7 +6,7 @@ When consuming meals considered **soups or stews**, players will be given the **
 
 Comfort makes players immune to cold (**Slowness**) and sickness (**Hunger** and **Weakness**). When first applied, these effects are immediately removed from the player, and cannot be reapplied by any means (not even commands) until Comfort wears off.
 
-The effect represents the warm feeling of wintry foods, which are often given to sick people to help them recover, as it's usually easier on the stomach and full of nutrients.
+The effect represents the warm feeling of wintry foods, which are often given to sick people to help them recover, as they're usually easier on the stomach and full of nutrients.
 
 Comfort can be given by external food items by adding them to the `comfort_foods` tag. Currently, the tag includes vanilla bowl foods, so make sure to give them a shot!
 
