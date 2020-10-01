@@ -1,4 +1,4 @@
-**Rich Soil** is an enhanced Dirt, more fertile and durable to the elements.
+**Rich Soil** is an enhanced type of dirt, more fertile and durable to the elements.
 
 ## Crafting
 
