@@ -4,10 +4,10 @@ The **Cooking Pot** is a workstation where plays can prepare and store a large a
 
 In order to prepare meals, the pot must be heated by the block underneath. This is indicated by boiling bubbles, steam and a campfire icon in the pot's interface: if flames appear, the pot is heated. There are many suitable heat sources by default, and more can be added through the `heat_sources` tag:
 
-* Fire
+* Fire and Soul Fire
 * Lava
 * Magma Block
-* Campfire (lit)
+* Campfire and Soul Campfire (lit)
 * Stove (lit)
 
 ## Usage
