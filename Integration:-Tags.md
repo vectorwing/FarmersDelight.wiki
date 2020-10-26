@@ -20,7 +20,7 @@ You can find all of them [clicking here!](https://github.com/vectorwing/FarmersD
 
 ### Block
 - `heat_sources` - Blocks in this tag emit enough heat to warm up a Cooking Pot to a boiling point, allowing it to cook meals. If the block has a LIT state (such as a Campfire), the mod will detect it, and boil the pot accordingly.
-- `tray_heat_sources` - Blocks in this tag are also included in `heat_sources` by default, but will display a metal tray to support the Cooking Pot above them. Such blocks may not be solid, or are too short to reach the pot's bottom, such as the Campfire.
+- `tray_heat_sources` - Blocks in this tag are also included in `heat_sources` by default, but will display a metal tray to support the Cooking Pot above them. This is purely for looks, as the pot may look like it's floating if the block isn't tall enough.
 - `compost_activators` - Blocks in this tag will slightly accelerate the decomposition of Organic Compost, if placed adjacent to it in a 3x3x2 area.
 
 ### Item
