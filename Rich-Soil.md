@@ -15,8 +15,8 @@ Currently, the following blocks behave as activators for Organic Compost:
 
 ## Usage
 
-When any growable plant is placed on Rich Soil, its growth will be randomly boosted, similar to the usage of Bone Meal.
+When any growable plant is placed on Rich Soil, its growth will be **randomly boosted**, similar to the usage of Bone Meal.
 
-Rich Soil can be tilled into Rich Farmland through the use of hoes. Rich Farmland is immune to mob trampling and won't unravel to Melons or Pumpkins, but requires hydration in order to boost crops.
+Rich Soil can be tilled into Rich Farmland through the use of hoes. Rich Farmland is **immune to mob trampling** and won't unravel to Melons or Pumpkins, but requires hydration in order to boost crops.
 
 Mushrooms planted on Rich Soil under sufficient darkness will eventually form a **Mushroom Colony**. Such colonies will grow from 2 to 5 mushroom caps over time, dropping them when harvested.
