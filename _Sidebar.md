@@ -3,10 +3,13 @@
 ### Gameplay Guides
 - [[Getting Started|Getting Started]]
 
-### Blocks
+### Workstations
 - [[Cooking Pot|Cooking-Pot]]
 - [[Stove|Stove]]
 - [[Cutting Board|Cutting-Board]]
+
+### Blocks
+- [[Rope|Rope]]
 - [[Basket|Basket]]
 - [[Rich Soil|Rich-Soil]]
 
