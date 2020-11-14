@@ -13,6 +13,9 @@
 - [[Basket|Basket]]
 - [[Rich Soil|Rich-Soil]]
 
+### Items
+- [[Knife|Knife]]
+
 ### Other
 - [[Effects|Effects]]
 
