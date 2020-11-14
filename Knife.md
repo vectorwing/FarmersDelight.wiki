@@ -1,0 +1,32 @@
+The **Knife** is a new category of tool/weapon, aimed at preparing ingredients and foraging resources from plants and animals.
+
+## Crafting
+
+Knives are tiered tools, much like pickaxes and swords, but they cannot be made out of wood or stone. The weakest knife available is the Flint Knife.
+
+Iron, Gold and Diamond Knives are craftable as usual, and the latter can be upgraded to a Netherite Knife in 1.16 and beyond.
+
+## Usage
+
+Knives work as a hybrid between a tool and a weapon. As a weapon, it swings faster than a sword for lesser damage, having a slightly inferior damage per second than swords, but pressuring an opponent more often.
+
+### Mining
+
+Knives are effective mining tools for the following types of blocks:
+* Cakes and pies;
+* All wool blocks;
+* Leaves;
+* Cobwebs;
+* Straw-based blocks.
+
+### Scavenging
+
+Knives have the ability to cleanly forage resources from harvested plants and slain animals.
+* When killing animals, their secondary drop (leather, feathers etc.) is **guaranteed** to drop once. For example, killing a cow with a knife transforms the odds of 0-2 Leather into 1-3 Leather;
+* When harvesting grassy plants (Tall Grass, Wheat and Rice), it may collect **Straw**, a useful crafting material. Harvesting crops guarantees a unit of Straw, but tall grass only has a small chance of dropping it;
+
+### Food preparation
+
+When combined with a Cutting Board, Knives allow players to portion and process ingredients, primarily for cooking.
+* Rice Panicles can be manually sliced open to retrieve both the Rice grain and a unit of Straw;
+* Certain food ingredients can be chopped into portions, together with bone meal from their bones. Food portions have exactly half the nourishment of the full piece, but are twice as efficient when used to prepare meals, as they can substitute a full piece in the recipe.
