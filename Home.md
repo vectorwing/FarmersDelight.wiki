@@ -21,6 +21,7 @@ Current languages:
 * ✅ **ko-KR** - Done! Upcoming for 1.16.3 (Credits to **qkrehf2**!)
 * ✅ **ru-RU** - Done! Upcoming for 1.16.3 (Credits to **GrayPix** and **Kanspirians**!)
 * ✅ **fr-FR** - Done! Upcoming for 1.16.3 (Credits to **Derrias**!)
+* ✅ **ja-JP** - Done! Upcoming for 1.16.3 (Credits to **FEMT1915**!)
 * 🔄 **de-DE** - In progress, Upcoming for 1.15.2 (Credits to **SebastianD334** and **Moralle**!)
 
 ### Development
