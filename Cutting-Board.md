@@ -2,6 +2,8 @@ The **Cutting Board** is a workstation where players can break down one item int
 
 ## Usage
 
+### Item splitting
+
 Items can be placed on the Cutting Board by using them on it. It always prefers receiving items from the off-hand, allowing players to hold their ingredients there while holding the tool in their main hand, processing the stack simply by holding the use button.
 
 When the correct tool is used on a valid item, it will be broken down into 1-4 different outputs, which are swiped sideways. Outputs always fly to the direction opposite to the Cutting Board's handle, allowing them to be collected by an item-capturing block, such as a Hopper or [[Basket|Basket]]. The tool receives 1 point of damage for each processed item.
@@ -12,6 +14,6 @@ By default, Farmer's Delight adds certain types of recipes for the following too
 * **Pickaxes**: splitting brick blocks back into individual bricks;
 * **Axes**: stripping wood for its bark, salvaging wooden furniture.
 
-## Tool carving
+### Tool carving
 
 Certain tools and weapons can be carved into the board's surface for display. To do so, sneak and right-click the board with the tool. Currently, it only works with tools and weapons.
