@@ -24,7 +24,7 @@ You can find all of them [clicking here!](https://github.com/vectorwing/FarmersD
 - `compost_activators` - Blocks in this tag will slightly accelerate the decomposition of Organic Compost, if placed adjacent to it in a 3x3x2 area.
 
 ### Item
-- `tools/knives` - An alternate tag for knives separated from the equivalent Forge tag. For now, it only determines items that can cut slices from pies by right-clicking their blocks, but this may change in the future.
+- `tools/knives` - An alternate tag for knives separated from the equivalent Forge tag. Used to determine items that can slice pie blocks, and included in the `straw_harvesters` tag.
 - `straw_harvesters` - Items in this tag will be able to retrieve **Straw** when harvesting grassy plants or crops. By default, all `farmersdelight:tools/knives` are included here. This allows other knives, or even tools such as hoes or sickles, to be introduced for straw farming.
 - `comfort_foods` - Items included here will grant 5 minutes of the **Comfort** buff when consumed. If you'd like one of your stews or meals to give this effect, just add it here! Effect length customization is being considered for future updates.
-- `wolf_prey` - Items included in this tag drop from animals targeted by wolves when they hunt. By default, this includes Sheep, Rabbit and Chicken. They are used to prepare **Dog Food** in a Cooking Pot.
+- `wolf_prey` - Items included in this tag are meats drop from animals hunted by Wolves. By default, this includes Sheep, Rabbit and Chicken. They are used to prepare **Dog Food** in a Cooking Pot.
