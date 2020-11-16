@@ -15,6 +15,7 @@
 
 ### Items
 - [[Knife|Knife]]
+- [[Milk Bottle|Milk-Bottle]]
 
 ### Other
 - [[Effects|Effects]]
