@@ -12,6 +12,7 @@
 - [[Rope|Rope]]
 - [[Basket|Basket]]
 - [[Rich Soil|Rich-Soil]]
+- [[Wild Crops|Wild-Crops]]
 
 ### Items
 - [[Knife|Knife]]
