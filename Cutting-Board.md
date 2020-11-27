@@ -12,7 +12,8 @@ By default, Farmer's Delight adds certain types of recipes for the following too
 
 * **Knives**: food portioning and processing;
 * **Pickaxes**: splitting brick blocks back into individual bricks;
-* **Axes**: stripping wood for its bark, salvaging wooden furniture.
+* **Axes**: stripping wood for its bark, salvaging wooden furniture;
+* **Shears**: salvaging leather items.
 
 ### Tool carving
 
