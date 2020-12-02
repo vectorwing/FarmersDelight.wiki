@@ -17,6 +17,7 @@
 ### Items
 - [[Knife|Knife]]
 - [[Milk Bottle|Milk-Bottle]]
+- [[Pet Foods|Pet-Foods]]
 
 ### Other
 - [[Effects|Effects]]
