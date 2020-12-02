@@ -21,4 +21,4 @@ Wild Crops spawn occasionally in nature at different biomes and climates. Since 
 * **Tomato Vines:** Non-spiked floor vines covered in tiny tomatoes.
 
 #### Swamps and Jungles
-* **Wild rice:** A thinner form of cultivated rice. Thrives in shallow puddles of water.
+* **Wild Rice:** A thinner form of cultivated rice. Thrives in shallow puddles of water.
