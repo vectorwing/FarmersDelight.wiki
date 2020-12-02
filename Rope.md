@@ -8,6 +8,10 @@ When placing Rope, you can use more ropes against the first one to **deploy them
 
 To suppress rope deployment, simply sneak while placing it. If there's no space underneath to deploy, it will also place normally.
 
-### Crafting Uses
+### Bell ringing
+
+If a Bell is directly above a column of up to 24 ropes, these ropes can be right-clicked to ring the bell. The rope directly under the bell will visually connect to it.
+
+### Crafting uses
 
 Ropes can be used instead of String and Slime to craft a single **Lead**, or woven into a **Safety Net**.
