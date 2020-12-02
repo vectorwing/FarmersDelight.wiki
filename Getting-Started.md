@@ -23,7 +23,7 @@ Upon starting a fresh new world, you might not be able to craft proper meals rig
 
 When exploring, keep an eye out for certain flowering plants. All crops, from both this mod and vanilla, now spawn in nature as **Wild Patches**. These wild variants are rather rough, and not very suitable for eating, so you'll only be able to forage one sample or seed out of them. However, this might be more than enough to kickstart a humble farm once you settle down somewhere.
 
-![Wild Patches](https://i.imgur.com/JftsJ8V.png)
+![Wild Crops](https://i.imgur.com/1bKoLut.png)
 
 If you can't seem to find these elusive plants anywhere, you can always resort to visiting a local Village. The residents might have some leftover seeds and produce to offer you.
 
