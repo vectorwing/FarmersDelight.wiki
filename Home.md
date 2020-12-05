@@ -17,12 +17,13 @@ We're always looking to translate the mod to different languages! As it's still 
 Current languages:
 * ✴️ **en-US** - Default with every release
 * ✴️ **pt-BR** - Default with every release (but feel free to suggest improvements!)
-* ✅ **zh-CN** - Done! Upcoming for 1.16.3 (Credits to **WuzgXY-GitHub**, **TUsama** and **ChillirCR**!)
-* ✅ **ko-KR** - Done! Upcoming for 1.16.3 (Credits to **qkrehf2**!)
-* ✅ **ru-RU** - Done! Upcoming for 1.16.3 (Credits to **GrayPix** and **Kanspirians**!)
-* ✅ **fr-FR** - Done! Upcoming for 1.16.3 (Credits to **Derrias**!)
-* ✅ **ja-JP** - Done! Upcoming for 1.16.3 (Credits to **FEMT1915**!)
-* 🔄 **de-DE** - In progress, Upcoming for 1.15.2 (Credits to **SebastianD334** and **Moralle**!)
+* ✅ **zh-CN** - Done! (Credits to **WuzgXY-GitHub**, **TUsama** and **ChillirCR**!)
+* ✅ **ko-KR** - Done! (Credits to **qkrehf2**!)
+* ✅ **ru-RU** - Done! (Credits to **GrayPix** and **Kanspirians**!)
+* ✅ **fr-FR** - Done! (Credits to **Derrias**!)
+* ✅ **ja-JP** - Done! (Credits to **FEMT1915**!)
+* ✅ **es-ES** - Done! (Credits to **tild09**!)
+* 🔄 **de-DE** - In progress (Credits to **SebastianD334** and **Moralle**!)
 
 ### Development
 
