@@ -19,7 +19,7 @@ Current languages:
 * ✴️ **pt-BR** - Default with every release (but feel free to suggest improvements!)
 * ✅ **zh-CN** - Done! (Credits to **WuzgXY-GitHub**, **TUsama** and **ChillirCR**!)
 * ✅ **ko-KR** - Done! (Credits to **qkrehf2**!)
-* ✅ **ru-RU** - Done! (Credits to **GrayPix** and **Kanspirians**!)
+* ✅ **ru-RU** - Done! (Credits to **GrayPix**, **Kanspirians** and **ksk-waqs**!)
 * ✅ **fr-FR** - Done! (Credits to **Derrias**!)
 * ✅ **ja-JP** - Done! (Credits to **FEMT1915**!)
 * ✅ **es-ES** - Done! (Credits to **tild09**!)
