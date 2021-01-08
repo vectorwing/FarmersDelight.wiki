@@ -10,7 +10,7 @@ Keep in mind the contents of this guide assume you're using the latest version w
 
 This mod does not have a guide book. If you'd like to play by yourself, make sure to check the **Advancements!**
 
-You can press the **L** key (by default) to open the Advancements screen in-game, and check either the farming or cooking branches for clues on what to do next. The tab is enabled as son as you pick up any item.
+You can press the **L** key (by default) to open the Advancements screen in-game, and check either the farming or cooking branches for clues on what to do next. The tab is enabled as soon as you pick up any item.
 
 Don't be afraid to experiment on your own! The mod is quite simple, and part of the fun is not knowing everything right away. ;)
 
@@ -27,7 +27,7 @@ Farmer's Delight introduces a few new mechanics for early-game: new tools to hel
 - They act as a modest melee weapon: swings faster than a sword for lesser damage;
 - Later on, they are also useful for cutting and portioning ingredients when preparing meals.
 
-Knives are tiered like standard tools, except they cannot be made out of wood or normal stone. The simplest one you can make is the **Flint Knife**. Now is the time to find and dig up some gravel!
+Knives are tiered like standard tools, except they cannot be made out of wood or stone. The simplest one you can make is the **Flint Knife**. Now is the time to find and dig up some gravel!
 
 ### Straw and Rope
 
@@ -46,7 +46,7 @@ When traversing your world, keep an eye out for certain features that stand out 
 
 ### Wild Crops
 
-When exploring, keep an eye out for certain flowering plants. All crops, from both this mod and vanilla, now spawn in nature as **Wild Crops**. These wild variants are rather rough, and not very suitable for eating, so you'll only be able to forage one sample or seed out of them. However, this might be more than enough to kickstart a humble farm once you settle down somewhere.
+When exploring, keep an eye out for certain flowering plants. All crops, from both this mod and vanilla, now spawn in nature as **[[Wild Crops|Wild-Crops]]**. These wild variants are rather rough, and not very suitable for eating, so you'll only be able to forage one sample or seed out of them. However, this might be more than enough to kickstart a humble farm once you settle down somewhere.
 
 Each wild crop depends on certain biomes or temperatures, so make sure to cover as many places as you can!
 
@@ -54,7 +54,7 @@ Each wild crop depends on certain biomes or temperatures, so make sure to cover 
 
 If you can't seem to find these elusive plants anywhere, you can resort to other means:
 
-- **Village Houses** may contain samples of the new crop in a chest. I'm sure the Villagers won't mind sharing a few samples with you;
+- **Village Houses** may contain samples of the new crops in a chest. I'm sure the Villagers won't mind sharing a few samples with you;
 - **Shipwreck Supplies** are often rumored to contain a few remnants of cargo left behind. Who knows, maybe you'll find some food in there...
 
 ### Compost Heaps
@@ -63,13 +63,25 @@ Farmers are no strangers to farming, as one would expect; sometimes you may see 
 
 Compost Heaps are houses dedicated to treating and processing a pile of **Organic Compost**, made from organic leftovers, straw and dirt. This rather smelly mixture may seem strange at first, but given enough sunshine and moisture, will eventually become a valuable farming resource: **[[Rich Soil!|Rich-Soil]]**
 
-You can make this stuff on your own, too. Aside from the aforementioned materials, you can pick either of two roughages:
+## Farming and Cooking
 
-- Rotten Flesh, sliced off from all the Zombies swarming your base;
-- Tree Bark, carefully stripped from logs on a Cutting Board.
+Once you have settled somewhere, plotted a few farms and corralled some animals, it's time to reward yourself with some quality food!
 
-Once you have a bunch, place them in-world to decompose. The process is quite slow, but it can be accelerated with a few elements.
+Farmer's Delight introduces a myriad of different meals to prepare, using various ingredients. Meals are designed to keep you not only very well fed, but to also benefit you in other ways.
 
-- Make sure your compost has plenty of sunlight and moisture from nearby water sources;
-- Some organic matter can accelerate the breakdown of compost. **Mushrooms** are nature's little janitors, and a prime choice for compost heaps, but piles of Podzol and Mycelium work just as well!
-- Compost likes to be clumped tightly, rather than spread out. This allows it to heat up better!
+It all begins with the **[[Cooking Pot|Cooking-Pot]]**.
+
+![Camping Out](https://i.imgur.com/i0kj8RZ.png)
+
+
+The **Cooking Pot** is a workstation where you can both prepare and store a large amount of meals. When placed above any suitable heat source (campfire, open flames, lava, a stove etc.), it will start bubbling, indicating it's ready to cook.
+
+You can put up to six ingredients inside a pot. If they match, the pot will start cooking them up into a meal. Most meals need a container to be served on, such as Bowls; the result slot will tell you which one to use. Simply add the container on the corresponding slot, or right-click the pot with it, to take a serving!
+
+![Cooking Pot Interface](https://i.imgur.com/sttwEKi.png)
+
+Meals tend to be quite large, so they don't stack up as high in your inventory. If you're not going to eat them all right away, you can just mine the whole pot and take it with you! Cooking Pots can hold 64 servings of any meal with a container, regardless of their maximum stack limit.
+
+![A Cooking Pot loaded with some meals](https://i.imgur.com/2N4PMBp.png)
+
+By this point, you should be all set. Keep an eye out for ingredients that you might have ignored before, such as Eggs, Mushrooms or Beetroots, as they are now essential parts of certain recipes. Hopefully this mod will get you farming a little bit of everything, to try out new dishes!
