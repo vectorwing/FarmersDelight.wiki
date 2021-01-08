@@ -39,3 +39,37 @@ Ropes can also be crafted into a few things:
 
 - 5 Ropes can be tied into a single **Lead**, to help you corral animals early on;
 - A 2x2 of Ropes can be crafted into a **Safety Net**, a block that fully absorbs your fall without dealing damage.
+
+## Exploring the land
+
+When traversing your world, keep an eye out for certain features that stand out from the norm.
+
+### Wild Crops
+
+When exploring, keep an eye out for certain flowering plants. All crops, from both this mod and vanilla, now spawn in nature as **Wild Crops**. These wild variants are rather rough, and not very suitable for eating, so you'll only be able to forage one sample or seed out of them. However, this might be more than enough to kickstart a humble farm once you settle down somewhere.
+
+Each wild crop depends on certain biomes or temperatures, so make sure to cover as many places as you can!
+
+![Wild Crops](https://i.imgur.com/1bKoLut.png)
+
+If you can't seem to find these elusive plants anywhere, you can resort to other means:
+
+- **Village Houses** may contain samples of the new crop in a chest. I'm sure the Villagers won't mind sharing a few samples with you;
+- **Shipwreck Supplies** are often rumored to contain a few remnants of cargo left behind. Who knows, maybe you'll find some food in there...
+
+### Compost Heaps
+
+Farmers are no strangers to farming, as one would expect; sometimes you may see Villagers experimenting with a larger-scale form of composting.
+
+Compost Heaps are houses dedicated to treating and processing a pile of **Organic Compost**, made from organic leftovers, straw and dirt. This rather smelly mixture may seem strange at first, but given enough sunshine and moisture, will eventually become a valuable farming resource: **[[Rich Soil!|Rich-Soil]]**
+
+You can make this stuff on your own, too. Aside from the aforementioned materials, you can pick either of two roughages:
+
+- Rotten Flesh, sliced off from all the Zombies swarming your base;
+- Tree Bark, carefully stripped from logs on a Cutting Board.
+
+Once you have a bunch, place them in-world to decompose. The process is quite slow, but it can be accelerated with a few elements.
+
+- Make sure your compost has plenty of sunlight and moisture from nearby water sources;
+- Some organic matter can accelerate the breakdown of compost. **Mushrooms** are nature's little janitors, and a prime choice for compost heaps, but piles of Podzol and Mycelium work just as well!
+- Compost likes to be clumped tightly, rather than spread out. This allows it to heat up better!
