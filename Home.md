@@ -23,13 +23,14 @@ Current languages:
 * ✅ **fr-FR** - Done! (Credits to **Derrias**!)
 * ✅ **ja-JP** - Done! (Credits to **FEMT1915**!)
 * ✅ **es-ES** - Done! (Credits to **tild09**!)
+* ✅ **pl-PL** - Done! (Credits to **przemykomo**!)
 * 🔄 **de-DE** - In progress (Credits to **SebastianD334** and **Moralle**!)
 
 ### Development
 
 If you'd like to help tackle issues or suggest improvements to the existing codebase, feel free to open a PR! Coding feedback is very appreciated. 
 
-* **1.16.1+** - 0.2.4 (Active)
+* **1.16.3+** - 0.2.4b (Active)
 * 1.15.2 - 0.2.4 (Discontinued)
 
 ### Wiki Editing
