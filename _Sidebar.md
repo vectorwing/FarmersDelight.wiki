@@ -22,6 +22,6 @@
 ### Other
 - [[Effects|Effects]]
 
-### Customization
-- [[Integration: Cooking Pot|Integration:-Cooking-Pot]]
-- [[Integration: Tags|Integration:-Tags]]
+### Integration
+- [[Cooking Pot Recipes|Cooking-Pot-Recipes]]
+- [[Tags|Tags]]
