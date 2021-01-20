@@ -9,8 +9,7 @@ Tags under the `forge` namespace are used on recipes, for cross-mod compatibilit
 You can find all of them [clicking here!](https://github.com/vectorwing/FarmersDelight/tree/1.16.3/src/generated/resources/data/forge/tags/items)
 
 ### Item
-- `tools/axes`, `tools/pickaxes` and `tools/knives` - These tags are currently employed to detect tools usable in the Cutting Board to process recipes. This is a temporary solution, and ToolType detection is being studied for future updates.
-- WIP
+- `tools/knives` - Knife-cutting recipes consult this tag instead of a "knife" tool type, to broaden compatibility with other modded knives.
 
 ## Mod tags
 
@@ -22,10 +21,13 @@ You can find all of them [clicking here!](https://github.com/vectorwing/FarmersD
 - `heat_sources` - Blocks in this tag emit enough heat to warm up a Cooking Pot to a boiling point, allowing it to cook meals. If the block has a LIT state (such as a Campfire), the mod will detect it, and boil the pot accordingly.
 - `tray_heat_sources` - Blocks in this tag are also included in `heat_sources` by default, but will display a metal tray to support the Cooking Pot above them. This is purely for looks, as the pot may look like it's floating if the block isn't tall enough.
 - `compost_activators` - Blocks in this tag will slightly accelerate the decomposition of Organic Compost, if placed adjacent to it in a 3x3x3 area.
-- `unaffected_by_rich_soil` - Blocks in this tag will **not** be randomly boosted by Rich Soil when planted on it. Currently includes Wild Crops and Twisting Vines to avoid uncontrolled proliferation.
+- `unaffected_by_rich_soil` - Blocks in this tag will **not** be randomly boosted by Rich Soil when planted on it. Currently includes blocks where a boost would either be inconvenient or cause uncontrolled growth.
 
 ### Item
-- `tools/knives` - An alternate tag for knives separated from the equivalent Forge tag. Used to determine items that can slice pie blocks, and included in the `straw_harvesters` tag.
+- `tools/knives` - An alternate tag for knives separated from the equivalent Forge tag. Used to determine items that possess the Knife's general functions in Farmer's Delight:
+  - Scavenging for guaranteed or new drops from slain animals;
+  - Harvesting straw from grassy plants (see `straw_harvesters`)
+  - Interacting with cakes, pies and pumpkins on right-click.
 - `straw_harvesters` - Items in this tag will be able to retrieve **Straw** when harvesting grassy plants or crops. By default, all `farmersdelight:tools/knives` are included here. This allows other knives, or even tools such as hoes or sickles, to be introduced for straw farming.
 - `comfort_foods` - Items included here will grant 5 minutes of the **Comfort** buff when consumed. If you'd like one of your stews or meals to give this effect, just add it here! Effect length customization is being considered for future updates.
 - `wolf_prey` - Items included in this tag are meats drop from animals hunted by Wolves. By default, this includes Sheep, Rabbit and Chicken. They are used to prepare **Dog Food** in a Cooking Pot.
