@@ -6,7 +6,7 @@ Below you'll find more details on each one, as of version **0.2.3** of the mod.
 
 Tags under the `forge` namespace are used on recipes, for cross-mod compatibility. Most of them are **not** official, but are used on other mods!
 
-You can find all of them [clicking here!](https://github.com/vectorwing/FarmersDelight/tree/1.15.2/src/generated/resources/data/forge/tags/items)
+You can find all of them [clicking here!](https://github.com/vectorwing/FarmersDelight/tree/1.16.3/src/generated/resources/data/forge/tags/items)
 
 ### Item
 - `tools/axes`, `tools/pickaxes` and `tools/knives` - These tags are currently employed to detect tools usable in the Cutting Board to process recipes. This is a temporary solution, and ToolType detection is being studied for future updates.
@@ -16,7 +16,7 @@ You can find all of them [clicking here!](https://github.com/vectorwing/FarmersD
 
 Tags under the `farmersdelight` namespace are used to dictate gameplay interactions, for the most part.
 
-You can find all of them [clicking here!](https://github.com/vectorwing/FarmersDelight/tree/1.15.2/src/generated/resources/data/farmersdelight/tags)
+You can find all of them [clicking here!](https://github.com/vectorwing/FarmersDelight/tree/1.16.3/src/generated/resources/data/farmersdelight/tags)
 
 ### Block
 - `heat_sources` - Blocks in this tag emit enough heat to warm up a Cooking Pot to a boiling point, allowing it to cook meals. If the block has a LIT state (such as a Campfire), the mod will detect it, and boil the pot accordingly.
