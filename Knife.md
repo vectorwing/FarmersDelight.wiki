@@ -23,6 +23,8 @@ Knives are effective mining tools for the following types of blocks:
 
 Knives have the ability to cleanly **forage resources** from harvested plants and slain animals.
 * When killing animals, their secondary drop (leather, feathers etc.) is **guaranteed** to drop once. For example, killing a cow with a knife transforms the odds of 0-2 Leather into 1-3 Leather;
+  * Pigs, in particular, have a chance to drop **Ham** when slain with a knife, with chances affected by Looting;
+  * Hoglins are guaranteed to drop 1 Ham when scavenged, with Looting increasing the odds of getting 2 units.
 * When harvesting grassy plants (Tall Grass, Wheat and Rice), it may collect **Straw**, a useful crafting material. Harvesting crops guarantees a unit of Straw, but tall grass only has a small chance of dropping it;
 
 ### Food preparation
