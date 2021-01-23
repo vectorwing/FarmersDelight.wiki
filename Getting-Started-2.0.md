@@ -42,8 +42,6 @@ Ropes can also be crafted into a few things:
 
 ## Exploring the land
 
-When traversing your world, keep an eye out for certain features that stand out from the norm.
-
 ### Wild Crops
 
 When exploring, keep an eye out for certain flowering plants. All crops, from both this mod and vanilla, now spawn in nature as **[[Wild Crops|Wild-Crops]]**. These wild variants are rather rough, and not very suitable for eating, so you'll only be able to forage one sample or seed out of them. However, this might be more than enough to kickstart a humble farm once you settle down somewhere.
@@ -61,13 +59,15 @@ If you can't seem to find these elusive plants anywhere, you can resort to other
 
 Farmers are no strangers to farming, as one would expect; sometimes you may see Villagers experimenting with a larger-scale form of composting.
 
+![A Compost House in a Plains Village](https://i.imgur.com/h1l3Uvc.png)
+
 Compost Heaps are houses dedicated to treating and processing a pile of **Organic Compost**, made from organic leftovers, straw and dirt. This rather smelly mixture may seem strange at first, but given enough sunshine and moisture, will eventually become a valuable farming resource: **[[Rich Soil!|Rich-Soil]]**
 
 ## Farming and Cooking
 
 Once you have settled somewhere, plotted a few farms and corralled some animals, it's time to reward yourself with some quality food!
 
-Farmer's Delight introduces a myriad of different meals to prepare, using various ingredients. Meals are designed to keep you not only very well fed, but to also benefit you in other ways.
+Farmer's Delight introduces a myriad of different meals to prepare, using various ingredients. Meals are designed to keep you not only very well fed, but to also benefit you in other ways. There are many different things to make, both sweet and savory, and they all involve ingredients you might not have given much attention to in the past!
 
 It all begins with the **[[Cooking Pot|Cooking-Pot]]**.
 
