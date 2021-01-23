@@ -4,7 +4,7 @@
 
 Rich Soil cannot be directly crafted. To make it, you must craft **Organic Compost** and place it into the world, letting it decompose over time.
 
-Organic Compost will decompose more easily under sunlight and moisture from nearby water, but doesn't actually hydrate like farmland. It can also be gently accelerated by placing **activators** next to it, in a 3x3x2 area centered on itself.
+Organic Compost will decompose more easily under sunlight and moisture from nearby water, but doesn't actually hydrate like farmland. It can also be gently accelerated by placing **activators** next to it, in a 3x3x3 area centered on itself.
 
 Currently, the following blocks behave as activators for Organic Compost:
 
