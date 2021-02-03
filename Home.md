@@ -17,13 +17,16 @@ We're always looking to translate the mod to different languages! As it's still 
 Current languages:
 * ✴️ **en-US** - Default with every release
 * ✴️ **pt-BR** - Default with every release (but feel free to suggest improvements!)
+* ✴️ **en-PT** - Pirate Speak is updated whenever I feel a bit groggy. ;)
 * ✅ **zh-CN** - Done! (Credits to **WuzgXY-GitHub**, **TUsama** and **ChillirCR**!)
+* ✅ **zh-TW** - Done! (Credits to **Pancakes0228**!)
 * ✅ **ko-KR** - Done! (Credits to **qkrehf2**!)
 * ✅ **ru-RU** - Done! (Credits to **GrayPix**, **Kanspirians** and **ksk-waqs**!)
 * ✅ **fr-FR** - Done! (Credits to **Derrias**!)
-* ✅ **ja-JP** - Done! (Credits to **FEMT1915**!)
+* ✅ **ja-JP** - Done! (Credits to **FEMT1915** and **CKenJa**!)
 * ✅ **es-ES** - Done! (Credits to **tild09**!)
 * ✅ **pl-PL** - Done! (Credits to **przemykomo**!)
+* ✅ **fi-FI** - Done! (Credits to **Markus1002**!)
 * 🔄 **de-DE** - In progress (Credits to **SebastianD334** and **Moralle**!)
 
 ### Development
