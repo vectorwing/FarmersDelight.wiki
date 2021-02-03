@@ -33,7 +33,7 @@ Current languages:
 
 If you'd like to help tackle issues or suggest improvements to the existing codebase, feel free to open a PR! Coding feedback is very appreciated. 
 
-* **1.16.3+** - 0.3.0 (Active)
+* **1.16.3+** - 0.3.2 (Active)
 * 1.15.2 - 0.2.4 (Discontinued)
 
 ### Wiki Editing
