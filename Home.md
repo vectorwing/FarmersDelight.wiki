@@ -4,7 +4,7 @@ This is a work-in-progress wiki for the mod, including references, guides and mo
 
 ## Disclaimer
 
-This wiki, unless otherwise stated, always refers to the latest version of the mod (as of now, version **0.3.0**). If you're arriving from an earlier version, or from a modpack, keep in mind details may have changed since then, or customized to a different form of gameplay.
+This wiki, unless otherwise stated, always refers to the latest version of the mod (as of now, version **0.3.2**). If you're arriving from an earlier version, or from a modpack, keep in mind details may have changed since then, or customized to a different form of gameplay.
 
 ## Contributing
 
