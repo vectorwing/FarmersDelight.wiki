@@ -1,6 +1,8 @@
 This page contains instructions on how to write a custom recipe for Farmer's Delight's **Cutting Board**.
 
-**NOTE: As of version 0.4, the mod uses a new syntax for axe and pickaxe recipes, so they have broader compatibility with other mods. If you are a modpack or datapack creator, we highly recommend updating your recipes to use `farmersdelight:tool` if applicable. An example can be found [here](https://github.com/vectorwing/FarmersDelight/blob/1.16.3/src/generated/resources/data/farmersdelight/recipes/cutting/acacia_log.json#L8).**
+**NOTE: As of version 0.4, the mod uses a new syntax for axe and pickaxe recipes, so they have broader compatibility with other mods.**
+
+**If you are a modpack or datapack creator, and you added/modified a recipe using axes/pickaxes/shovels, you MUST change it to use the new `farmersdelight:tool` format, or else the recipe will no longer work! An example can be found [here](https://github.com/vectorwing/FarmersDelight/blob/1.16.3/src/generated/resources/data/farmersdelight/recipes/cutting/acacia_log.json#L8).**
 
 ## Template
 
