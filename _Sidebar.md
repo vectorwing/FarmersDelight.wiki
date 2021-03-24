@@ -24,4 +24,5 @@
 
 ### Integration
 - [[Cooking Pot Recipes|Cooking-Pot-Recipes]]
+- [[Cutting Board Recipes|Cutting-Board-Recipes]]
 - [[Tags|Tags]]
