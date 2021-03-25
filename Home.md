@@ -4,7 +4,7 @@ This is a work-in-progress wiki for the mod, including references, guides and mo
 
 ## Disclaimer
 
-This wiki, unless otherwise stated, always refers to the latest version of the mod (as of now, version **0.3.2**). If you're arriving from an earlier version, or from a modpack, keep in mind details may have changed since then, or customized to a different form of gameplay.
+This wiki, unless otherwise stated, always refers to the latest version of the mod (as of now, version **0.4**). If you're arriving from an earlier version, or from a modpack, keep in mind details may have changed since then, or customized to a different form of gameplay.
 
 ## Contributing
 
@@ -33,7 +33,7 @@ Current languages:
 
 If you'd like to help tackle issues or suggest improvements to the existing codebase, feel free to open a PR! Coding feedback is very appreciated. 
 
-* **1.16.3+** - 0.3.2 (Active)
+* **1.16.3+** - 0.4 (Active)
 * 1.15.2 - 0.2.4 (Discontinued)
 
 ### Wiki Editing
