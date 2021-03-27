@@ -8,14 +8,13 @@ Iron, Gold and Diamond Knives are craftable as usual, and the latter can be upgr
 
 ## Usage
 
-Knives work as a hybrid between a tool and a weapon. As a weapon, it **swings faster** than a sword while dealing **weaker strikes**. They have a slightly inferior damage per second (DPS) than swords, but can pressure an opponent more often.
+Knives work as a hybrid between a tool and a weapon. As a weapon, it **swings faster** than a sword while dealing **weaker strikes**. They have a slightly inferior damage per second (DPS) than swords, but can pressure an opponent more often through a shorter knockback.
 
 ### Mining
 
 Knives are effective mining tools for the following types of blocks:
 * Cakes and pies;
 * All wool blocks;
-* Leaves;
 * Cobwebs;
 * Straw-based blocks.
 
