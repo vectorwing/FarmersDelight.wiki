@@ -13,6 +13,7 @@
 - [[Basket|Basket]]
 - [[Rich Soil|Rich-Soil]]
 - [[Wild Crops|Wild-Crops]]
+- [[Mushroom Colony|Mushroom-Colony]]
 
 ### Items
 - [[Knife|Knife]]
