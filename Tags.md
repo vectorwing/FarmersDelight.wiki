@@ -1,6 +1,6 @@
 Farmer's Delight employs a list of [tags](https://mcforge.readthedocs.io/en/latest/utilities/tags/) to determine recipe and gameplay compatibility.
 
-Below you'll find more details on each one, as of version **0.3.0** of the mod.
+Below you'll find more details on each one, as of version **0.4.3** of the mod.
 
 ## Forge tags
 
