@@ -14,20 +14,31 @@ If you'd like to contribute to the project, here's some info to help you out!
 
 We're always looking to translate the mod to different languages! As it's still under development, things may change or be incremented rapidly, meaning translations may not always be able to keep up. Regardless, any effort is appreciated! It's an honor to receive translations, and if you need any help regarding naming and phrasing context, feel free to drop a PR or a message!
 
-Current languages:
-* ✴️ **en-US** - Default with every release
-* ✴️ **pt-BR** - Default with every release (but feel free to suggest improvements!)
-* ✴️ **en-PT** - Pirate Speak is updated whenever I feel a bit groggy. ;)
-* ✅ **zh-CN** - Done! (Credits to **WuzgXY-GitHub**, **TUsama** and **ChillirCR**!)
-* ✅ **zh-TW** - Done! (Credits to **Pancakes0228**!)
-* ✅ **ko-KR** - Done! (Credits to **qkrehf2**!)
-* ✅ **ru-RU** - Done! (Credits to **GrayPix**, **Kanspirians** and **ksk-waqs**!)
-* ✅ **fr-FR** - Done! (Credits to **Derrias**!)
-* ✅ **ja-JP** - Done! (Credits to **FEMT1915** and **CKenJa**!)
-* ✅ **es-ES** - Done! (Credits to **tild09** and **FrannDzs**!)
-* ✅ **pl-PL** - Done! (Credits to **przemykomo**!)
-* ✅ **fi-FI** - Done! (Credits to **Markus1002**!)
-* 🔄 **de-DE** - In progress (Credits to **SebastianD334** and **Moralle**!)
+#### Current languages as of 0.4.3:
+| Language | Status | Credits/Comments | 
+| --- | --- | --- |
+| **en-US** | ✴️ Default | Default with every release |
+| **pt-BR** | ✴️ Default | Default with every release (but feel free to suggest improvements!) |
+| **en_PT** | ✴️ Default | **Pirate Speak** - Written whenever I feel groggy. ;) |
+| **de-DE** | 🔄 Outdated | **SebastianD334, Moralle** |
+| **es-AR** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
+| **es-CL** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
+| **es-EC** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
+| **es-ES** | ✅ Done | **tild09, FrannDzs** |
+| **es-MX** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
+| **es-UY** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
+| **es-VE** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
+| **fi-FI** | 🔄 Outdated | **Markus1002** |
+| **fr-FR** | 🔄 Outdated | **Derrias** |
+| **id_ID** | 🔄 Outdated | **ArikHn** |
+| **ja-JP** | 🔄 Outdated | **FEMT1915, CKenJa** |
+| **ko-KR** | 🔄 Outdated | **qkrehf2** |
+| **pl-PL** | 🔄 Outdated | **przemykomo** |
+| **pt-PT** | ✅ Done | **axelrodii** |
+| **ru-RU** | 🔄 Outdated | **GrayPix, Kanspirians, ksk-waqs** |
+| **tr-TR** | ✅ Done | **Ali (whitelight3001)** |
+| **zh-CN** | 🔄 Outdated | **WuzgXY-GitHub, TUsama, ChillirCR** |
+| **zh-TW** | 🔄 Outdated | **Pancakes0228** |
 
 ### Development
 
