@@ -1,10 +1,10 @@
 Welcome to the **Farmer's Delight** wiki!
 
-This is a work-in-progress wiki for the mod, including references, guides and modpack-related integrations. Since the mod is still under development, pages will be added slowly, as features solidify and get polished for a release.
+Here you can find some general information about the mod: how its mechanics work, how to customize it, how to contribute to the project etc. This wiki is updated regularly as new things happen, so keep an eye out!
 
 ## Disclaimer
 
-This wiki, unless otherwise stated, always refers to the latest version of the mod (as of now, version **0.4**). If you're arriving from an earlier version, or from a modpack, keep in mind details may have changed since then, or customized to a different form of gameplay.
+This wiki, unless otherwise stated, always refers to the latest version of the mod (as of now, version **0.4.3**). If you're arriving from an earlier version, or from a modpack, keep in mind details may have changed since then, or customized to a different form of gameplay.
 
 ## Contributing
 
@@ -24,7 +24,7 @@ Current languages:
 * ✅ **ru-RU** - Done! (Credits to **GrayPix**, **Kanspirians** and **ksk-waqs**!)
 * ✅ **fr-FR** - Done! (Credits to **Derrias**!)
 * ✅ **ja-JP** - Done! (Credits to **FEMT1915** and **CKenJa**!)
-* ✅ **es-ES** - Done! (Credits to **tild09**!)
+* ✅ **es-ES** - Done! (Credits to **tild09** and **FrannDzs**!)
 * ✅ **pl-PL** - Done! (Credits to **przemykomo**!)
 * ✅ **fi-FI** - Done! (Credits to **Markus1002**!)
 * 🔄 **de-DE** - In progress (Credits to **SebastianD334** and **Moralle**!)
@@ -33,7 +33,7 @@ Current languages:
 
 If you'd like to help tackle issues or suggest improvements to the existing codebase, feel free to open a PR! Coding feedback is very appreciated. 
 
-* **1.16.3+** - 0.4 (Active)
+* **1.16.3+** - 0.4.3 (Active)
 * 1.15.2 - 0.2.4 (Discontinued)
 
 ### Wiki Editing
