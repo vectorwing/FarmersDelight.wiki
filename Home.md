@@ -20,7 +20,7 @@ We're always looking to translate the mod to different languages! As it's still 
 | **en-US** | ✴️ Default | Default with every release |
 | **pt-BR** | ✴️ Default | Default with every release (but feel free to suggest improvements!) |
 | **en_PT** | ✴️ Default | **Pirate Speak** - Written whenever I feel groggy. ;) |
-| **de-DE** | 🔄 Outdated | **SebastianD334, Moralle** |
+| **de-DE** | 🔄 Outdated | **SebastianD334, Moralle, DaLumma** |
 | **es-AR** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
 | **es-CL** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
 | **es-EC** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
