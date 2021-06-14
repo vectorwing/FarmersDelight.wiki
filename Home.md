@@ -14,6 +14,11 @@ If you'd like to contribute to the project, here's some info to help you out!
 
 We're always looking to translate the mod to different languages! As it's still under development, things may change or be incremented rapidly, meaning translations may not always be able to keep up. Regardless, any effort is appreciated! It's an honor to receive translations, and if you need any help regarding naming and phrasing context, feel free to drop a PR or a message!
 
+#### Status Labels:
+* ✴️ **Default:** Always updated with the mod as new features are developed;
+* ✅ **Done:** This lang is complete and up to date with the newest version. Feel free to re-review and suggest changes, though!
+* 🔄 **Outdated:** This lang exists, but is currently missing lines from the latest update. Use a JSON Diff tool to check!
+
 #### Current languages as of 0.4.3:
 | Language | Status | Credits/Comments | 
 | --- | --- | --- |
