@@ -16,7 +16,7 @@ We're always looking to translate the mod to different languages! As it's still 
 
 #### Status Labels:
 * ✴️ **Default:** Always updated with the mod as new features are developed;
-* ✅ **Done:** This lang is complete and up to date with the newest version. Feel free to re-review and suggest changes, though!
+* ✅ **Done:** This lang is complete and up to date with the newest version. Feel free to suggest changes, though!
 * 🔄 **Outdated:** This lang exists, but is currently missing lines from the latest update. Use a JSON Diff tool to check!
 
 #### Current languages as of 0.4.3:
