@@ -40,7 +40,7 @@ We're always looking to translate the mod to different languages! As it's still 
 | **ko-KR** | 🔄 Outdated | **qkrehf2** |
 | **pl-PL** | 🔄 Outdated | **przemykomo** |
 | **pt-PT** | ✅ Done | **axelrodii** |
-| **ru-RU** | 🔄 Outdated | **GrayPix, Kanspirians, ksk-waqs** |
+| **ru-RU** | ✅ Done | **GrayPix, Kanspirians, ksk-waqs** |
 | **tr-TR** | ✅ Done | **Ali (whitelight3001)** |
 | **zh-CN** | 🔄 Outdated | **WuzgXY-GitHub, TUsama, ChillirCR** |
 | **zh-TW** | 🔄 Outdated | **Pancakes0228** |
