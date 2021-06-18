@@ -59,7 +59,7 @@ If you can't seem to find these elusive plants anywhere, you can resort to other
 
 ### Compost Heaps
 
-Farmers are no strangers to farming, as one would expect; sometimes you may see Villagers experimenting with a larger-scale form of composting.
+Farmers are no strangers to composting, as one would expect; sometimes you may see Villagers experimenting with a larger-scale form of composting their leftovers.
 
 ![A Compost House in a Plains Village](https://i.imgur.com/h1l3Uvc.png)
 
