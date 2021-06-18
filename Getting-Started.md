@@ -86,4 +86,6 @@ Meals tend to be quite large, so they don't stack up as high in your inventory. 
 
 ![A Cooking Pot loaded with some meals](https://i.imgur.com/2N4PMBp.png)
 
-By this point, you should be all set. Keep an eye out for ingredients that you might have ignored before, such as Eggs, Mushrooms or Beetroots, as they are now essential parts of certain recipes. Hopefully this mod will get you farming a little bit of everything, to try out new dishes!
+By this point, you should be all set. Keep an eye out for ingredients that you might have ignored before, such as Eggs, Mushrooms or Beetroots, as they are now essential parts of certain recipes.
+
+Hopefully this mod will get you farming a little bit of everything!
