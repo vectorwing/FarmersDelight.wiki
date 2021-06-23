@@ -4,7 +4,7 @@ Here you can find some general information about the mod: how its mechanics work
 
 ## Disclaimer
 
-This wiki, unless otherwise stated, always refers to the latest version of the mod (as of now, version **0.4.4**). If you're arriving from an earlier version, or from a modpack, keep in mind details may have changed since then, or customized to a different form of gameplay.
+This wiki, unless otherwise stated, always refers to the latest version of the mod (as of now, version **0.4.5**). If you're arriving from an earlier version, or from a modpack, keep in mind details may have changed since then, or customized to a different form of gameplay.
 
 ## Contributing
 
@@ -19,7 +19,7 @@ We're always looking to translate the mod to different languages! As it's still 
 * ✅ **Done:** This lang is complete and up to date with the newest version. Feel free to suggest changes, though!
 * 🔄 **Outdated:** This lang exists, but is currently missing lines from the latest update. Use a JSON Diff tool to check!
 
-#### Current languages as of 0.4.4:
+#### Current languages as of 0.4.5:
 | Language | Status | Credits/Comments | 
 | --- | --- | --- |
 | **en-US** | ✴️ Default | Default with every release |
@@ -50,7 +50,7 @@ We're always looking to translate the mod to different languages! As it's still 
 
 If you'd like to help tackle issues or suggest improvements to the existing codebase, feel free to open a PR! Coding feedback is very appreciated. 
 
-* **1.16.5+** - 0.4.4 (Active)
+* **1.16.5+** - 0.4.5 (Active)
 * 1.15.2 - 0.2.4 (Discontinued)
 
 ### Wiki Editing
