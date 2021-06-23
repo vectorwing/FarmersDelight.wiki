@@ -50,7 +50,7 @@ We're always looking to translate the mod to different languages! As it's still 
 
 If you'd like to help tackle issues or suggest improvements to the existing codebase, feel free to open a PR! Coding feedback is very appreciated. 
 
-* **1.16.3+** - 0.4.4 (Active)
+* **1.16.5+** - 0.4.4 (Active)
 * 1.15.2 - 0.2.4 (Discontinued)
 
 ### Wiki Editing
