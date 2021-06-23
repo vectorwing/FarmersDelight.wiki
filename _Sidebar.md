@@ -14,6 +14,7 @@
 - [[Rich Soil|Rich-Soil]]
 - [[Wild Crops|Wild-Crops]]
 - [[Mushroom Colony|Mushroom-Colony]]
+- [[Feast|Feast]]
 
 ### Items
 - [[Knife|Knife]]
