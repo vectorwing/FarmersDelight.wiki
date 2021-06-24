@@ -37,7 +37,7 @@ We're always looking to translate the mod to different languages! As it's still 
 | **fr-FR** | 🔄 Outdated | **Derrias** |
 | **id_ID** | 🔄 Outdated | **ArikHn** |
 | **it-IT** | ✅ Done | **simcosmico** |
-| **ja-JP** | 🔄 Outdated | **FEMT1915, CKenJa** |
+| **ja-JP** | ✅ Done | **FEMT1915, CKenJa** |
 | **ko-KR** | 🔄 Outdated | **qkrehf2** |
 | **pl-PL** | 🔄 Outdated | **przemykomo** |
 | **pt-PT** | ✅ Done | **axelrodii** |
