@@ -29,5 +29,6 @@ You can find all of them [clicking here!](https://github.com/vectorwing/FarmersD
   - Harvesting straw from grassy plants (see `straw_harvesters`)
   - Interacting with cakes, pies and pumpkins on right-click.
 - `straw_harvesters` - Items in this tag will be able to retrieve **Straw** when harvesting grassy plants or crops. By default, all `farmersdelight:tools/knives` are included here. This allows other knives, or even tools such as hoes or sickles, to be introduced for straw farming.
+- `offhand_equipment` - Items in this tag are commonly held in the off-hand by players. The **Cutting Board** will consult this tag and prevent such items from being inserted into it from the off-hand. This stops accidental placements, such as putting a Shield when you wanted to use the main-hand item instead.
 - `comfort_foods` - Items included here will grant 5 minutes of the **Comfort** buff when consumed. If you'd like one of your stews or meals to give this effect, just add it here! Effect length customization is being considered for future updates.
 - `wolf_prey` - Items included in this tag are meats drop from animals hunted by Wolves. By default, this includes Sheep, Rabbit and Chicken. They are used to prepare **Dog Food** in a Cooking Pot.
