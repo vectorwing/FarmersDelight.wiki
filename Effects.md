@@ -10,10 +10,10 @@ The effect represents the warm feeling of wintry foods, which are often given to
 
 Comfort can be given by external food items by adding them to the `comfort_foods` tag. Currently, the tag includes vanilla bowl foods, so make sure to give them a shot!
 
-## Nourished
+## Nourishment
 
-When consuming **plated (large) meals**, players will be given the **Nourished** effect for a varying amount of time.
+When consuming **plated (large) meals**, players will be given the **Nourishment** effect for a varying amount of time.
 
-Nourished prevents players from losing hunger or saturation through exhausting actions, such as running, jumping and attacking mobs. This effectively extends the hunger bar beyond its saturation limit, delaying the time before players need to eat again.
+Nourishment prevents players from losing hunger or saturation through exhausting actions, such as running, jumping and attacking mobs. This effectively extends the hunger bar beyond its saturation limit, delaying the time before players need to eat again.
 
 The effect will only pause itself when players take damage, and can spend saturation to regenerate health. This means players can spend their hunger bar up until it stops healing them (around 1.5 missing hunger points), but no further than that. This allows players to eat something else to keep healing, but won't let them starve to death until the effect wears off.
