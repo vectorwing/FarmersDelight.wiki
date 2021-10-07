@@ -39,7 +39,7 @@ We're always looking to translate the mod to different languages! As it's still 
 | **id_ID** | 🔄 Outdated | **ArikHn** |
 | **it-IT** | ✅ Done | **simcosmico** |
 | **ja-JP** | ✅ Done | **FEMT1915, CKenJa** |
-| **ko-KR** | 🔄 Outdated | **qkrehf2** |
+| **ko-KR** | ✅ Done | **qkrehf2** |
 | **pl-PL** | 🔄 Outdated | **przemykomo** |
 | **pt-PT** | ✅ Done | **axelrodii** |
 | **ru-RU** | ✅ Done | **GrayPix, Kanspirians, ksk-waqs** |
