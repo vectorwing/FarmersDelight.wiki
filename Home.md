@@ -17,7 +17,7 @@ We're always looking to translate the mod to different languages! As it's still 
 #### Status Labels:
 * ✴️ **Default:** Always updated with the mod as new features are developed;
 * ✅ **Done:** This lang is complete and up to date with the newest version. Feel free to suggest changes, though!
-* 🔄 **Outdated:** This lang exists, but is currently missing lines from the latest update. Use a JSON Diff tool to check!
+* 🔄 **Partial:** This lang exists, but is currently missing lines from the latest updates. Use a JSON Diff tool to check!
 
 #### Current languages as of 0.4.5:
 | Language | Status | Credits/Comments | 
@@ -34,18 +34,18 @@ We're always looking to translate the mod to different languages! As it's still 
 | **es-MX** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
 | **es-UY** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
 | **es-VE** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
-| **fi-FI** | 🔄 Outdated | **Markus1002** |
-| **fr-FR** | 🔄 Outdated | **Derrias** |
-| **id_ID** | 🔄 Outdated | **ArikHn** |
+| **fi-FI** | 🔄 Partial | **Markus1002** |
+| **fr-FR** | 🔄 Partial | **Derrias** |
+| **id_ID** | 🔄 Partial | **ArikHn** |
 | **it-IT** | ✅ Done | **simcosmico** |
 | **ja-JP** | ✅ Done | **FEMT1915, CKenJa** |
 | **ko-KR** | ✅ Done | **qkrehf2** |
-| **pl-PL** | 🔄 Outdated | **przemykomo** |
+| **pl-PL** | 🔄 Partial | **przemykomo** |
 | **pt-PT** | ✅ Done | **axelrodii** |
 | **ru-RU** | ✅ Done | **GrayPix, Kanspirians, ksk-waqs** |
 | **tr-TR** | ✅ Done | **Ali (whitelight3001)** |
-| **zh-CN** | 🔄 Outdated | **WuzgXY-GitHub, TUsama, ChillirCR** |
-| **zh-TW** | 🔄 Outdated | **Pancakes0228** |
+| **zh-CN** | 🔄 Partial | **WuzgXY-GitHub, TUsama, ChillirCR** |
+| **zh-TW** | 🔄 Partial | **Pancakes0228** |
 
 ### Development
 
