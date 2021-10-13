@@ -22,11 +22,11 @@ We're always looking to translate the mod to different languages! As it's still 
 #### Current languages as of 0.5.0:
 | Language | Status | Credits/Comments | 
 | --- | --- | --- |
-| **en-US** | ✴️ Default | Default with every release |
-| **pt-BR** | ✴️ Default | Default with every release (but feel free to suggest improvements!) |
-| **en_PT** | ✴️ Default | **Pirate Speak** - Written whenever I feel groggy. ;) |
+| **en-US** | ✴️ **Default** | Default with every release |
+| **pt-BR** | ✴️ **Default** | Default with every release (but feel free to suggest improvements!) |
+| **en_PT** | ✴️ **Default** | **Pirate Speak** - Written whenever I feel groggy. ;) |
 | **ca_ES** | 🔄 Partial | **VerdaPegasus** |
-| **de-DE** | 🔄 Partial | **SebastianD334, Moralle, DaLumma** |
+| **de-DE** | ✅ **Done** | **SebastianD334, Moralle, DaLumma** |
 | **es-AR** | 🔄 Partial | **Copied from es-ES** - Might have dialect inconsistencies |
 | **es-CL** | 🔄 Partial | **Copied from es-ES** - Might have dialect inconsistencies |
 | **es-EC** | 🔄 Partial | **Copied from es-ES** - Might have dialect inconsistencies |
@@ -35,14 +35,14 @@ We're always looking to translate the mod to different languages! As it's still 
 | **es-UY** | 🔄 Partial | **Copied from es-ES** - Might have dialect inconsistencies |
 | **es-VE** | 🔄 Partial | **Copied from es-ES** - Might have dialect inconsistencies |
 | **fi-FI** | 🔄 Partial | **Markus1002** |
-| **fr-FR** | 🔄 Partial | **Derrias** |
+| **fr-FR** | 🔄 Partial | **Derrias, BlackJamesYT** |
 | **id_ID** | 🔄 Partial | **ArikHn** |
 | **it-IT** | 🔄 Partial | **simcosmico** |
 | **ja-JP** | 🔄 Partial | **FEMT1915, CKenJa** |
 | **ko-KR** | 🔄 Partial | **qkrehf2** |
-| **pl-PL** | 🔄 Partial | **przemykomo** |
+| **pl-PL** | 🔄 Partial | **przemykomo, jogurciQ** |
 | **pt-PT** | 🔄 Partial | **axelrodii** |
-| **ru-RU** | 🔄 Partial | **GrayPix, Kanspirians, ksk-waqs** |
+| **ru-RU** | 🔄 Partial | **GrayPix, Kanspirians, ksk-waqs, Dimagreg** |
 | **tr-TR** | 🔄 Partial | **Ali (whitelight3001)** |
 | **zh-CN** | 🔄 Partial | **WuzgXY-GitHub, TUsama, ChillirCR** |
 | **zh-TW** | 🔄 Partial | **Pancakes0228** |
