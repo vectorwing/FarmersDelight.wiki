@@ -19,31 +19,31 @@ We're always looking to translate the mod to different languages! As it's still 
 * ✅ **Done:** This lang is complete and up to date with the newest version. Feel free to suggest changes, though!
 * 🔄 **Partial:** This lang exists, but is currently missing lines from the latest updates. Use a JSON Diff tool to check!
 
-#### Current languages as of 0.4.5:
+#### Current languages as of 0.5.0:
 | Language | Status | Credits/Comments | 
 | --- | --- | --- |
 | **en-US** | ✴️ Default | Default with every release |
 | **pt-BR** | ✴️ Default | Default with every release (but feel free to suggest improvements!) |
 | **en_PT** | ✴️ Default | **Pirate Speak** - Written whenever I feel groggy. ;) |
-| **ca_ES** | ✅ Done | **VerdaPegasus** |
-| **de-DE** | ✅ Done | **SebastianD334, Moralle, DaLumma** |
-| **es-AR** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
-| **es-CL** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
-| **es-EC** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
-| **es-ES** | ✅ Done | **tild09, FrannDzs** |
-| **es-MX** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
-| **es-UY** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
-| **es-VE** | ✅ Done | **Copied from es-ES** - Might have dialect inconsistencies |
+| **ca_ES** | 🔄 Partial | **VerdaPegasus** |
+| **de-DE** | 🔄 Partial | **SebastianD334, Moralle, DaLumma** |
+| **es-AR** | 🔄 Partial | **Copied from es-ES** - Might have dialect inconsistencies |
+| **es-CL** | 🔄 Partial | **Copied from es-ES** - Might have dialect inconsistencies |
+| **es-EC** | 🔄 Partial | **Copied from es-ES** - Might have dialect inconsistencies |
+| **es-ES** | 🔄 Partial | **tild09, FrannDzs** |
+| **es-MX** | 🔄 Partial | **Copied from es-ES** - Might have dialect inconsistencies |
+| **es-UY** | 🔄 Partial | **Copied from es-ES** - Might have dialect inconsistencies |
+| **es-VE** | 🔄 Partial | **Copied from es-ES** - Might have dialect inconsistencies |
 | **fi-FI** | 🔄 Partial | **Markus1002** |
 | **fr-FR** | 🔄 Partial | **Derrias** |
 | **id_ID** | 🔄 Partial | **ArikHn** |
-| **it-IT** | ✅ Done | **simcosmico** |
-| **ja-JP** | ✅ Done | **FEMT1915, CKenJa** |
-| **ko-KR** | ✅ Done | **qkrehf2** |
+| **it-IT** | 🔄 Partial | **simcosmico** |
+| **ja-JP** | 🔄 Partial | **FEMT1915, CKenJa** |
+| **ko-KR** | 🔄 Partial | **qkrehf2** |
 | **pl-PL** | 🔄 Partial | **przemykomo** |
-| **pt-PT** | ✅ Done | **axelrodii** |
-| **ru-RU** | ✅ Done | **GrayPix, Kanspirians, ksk-waqs** |
-| **tr-TR** | ✅ Done | **Ali (whitelight3001)** |
+| **pt-PT** | 🔄 Partial | **axelrodii** |
+| **ru-RU** | 🔄 Partial | **GrayPix, Kanspirians, ksk-waqs** |
+| **tr-TR** | 🔄 Partial | **Ali (whitelight3001)** |
 | **zh-CN** | 🔄 Partial | **WuzgXY-GitHub, TUsama, ChillirCR** |
 | **zh-TW** | 🔄 Partial | **Pancakes0228** |
 
