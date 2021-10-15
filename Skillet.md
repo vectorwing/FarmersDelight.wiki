@@ -1,0 +1,25 @@
+The **Skillet** is a weapon and portable food-cooking station, which can be operated by hand or as a block.
+
+## Overview
+
+Skillets can process any **campfire cooking** recipe, taking roughly 20% of the original time to cook each item (by default, 6 seconds for most recipes).
+
+It has two modes of operation:
+
+### Handheld
+When a player is wielding a skillet close to any `heat_sources`, they'll be able to cook any valid items in their **opposite hand** by holding the use button. This takes just as long as the block-mode operation. Processed items are put in the player's inventory, or dropped if there's not enough space.
+
+Players are able to operate the Skillet by hand at any location if they're currently on fire.
+
+### Block
+Players can sneak-use the skillet to **place it down** as a block. If placed above a valid heat source, it will be able to cook food items placed on it. The block form can hold on to a single stack of items, dropping them to the right side (handle pointing to the observer) when finished, requiring an item catcher to collect the items. Hoppers or [[Baskets|Basket]] are recommended.
+
+## Weapon
+
+Skillets can be used as a heavyweight melee weapon. They deal slightly less damage than an Iron Axe and have the same swing speed, but also possess **higher knockback** on each hit (roughly 2x as much). Their durability is the same as any Iron tool.
+
+## Enchantments
+
+Skillets can receive the same enchantments that a Sword can, with the exception of Sweeping Edge.
+
+**Fire Aspect** will increase the Skillet's cooking speed slightly per level, for both handheld and block modes. As a block, a heated Fire Aspect skillet will emit magic sparks to indicate this.
