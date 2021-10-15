@@ -5,6 +5,7 @@
 
 ### Workstations
 - [[Cooking Pot|Cooking-Pot]]
+- [[Skillet|Skillet]]
 - [[Stove|Stove]]
 - [[Cutting Board|Cutting-Board]]
 
