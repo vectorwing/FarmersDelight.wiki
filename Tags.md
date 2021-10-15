@@ -18,9 +18,10 @@ Tags under the `farmersdelight` namespace are used to dictate gameplay interacti
 You can find all of them [clicking here!](https://github.com/vectorwing/FarmersDelight/tree/1.16.3/src/generated/resources/data/farmersdelight/tags)
 
 ### Block
-- `heat_sources` - Blocks in this tag emit enough heat to warm up a Cooking Pot to a boiling point, allowing it to cook meals. If the block has a LIT state (such as a Campfire), the mod will detect it, and boil the pot accordingly.
-- `tray_heat_sources` - Blocks in this tag are also included in `heat_sources` by default, but will display a metal tray to support the Cooking Pot above them. This is purely for looks, as the pot may look like it's floating if the block isn't tall enough.
-- `compost_activators` - Blocks in this tag will slightly accelerate the decomposition of Organic Compost, if placed adjacent to it in a 3x3x3 area.
+- `heat_sources` - Blocks in this tag emit enough heat to **warm up** a Cooking Pot or Skillet to a boiling point, allowing it to cook meals. If the block has a LIT state (such as a Campfire), the mod will detect it, and only read heat if LIT is true.
+- `tray_heat_sources` - Blocks in this tag are also included in `heat_sources` by default, but will display a **metal tray** to support the Cooking Pot or Skillet above them. This is purely for looks, as the pot may look like it's floating if the block isn't tall enough.
+- `heat_conductors` - Blocks in this tag will **transfer heat** to the Cooking Pot and the Skillet, if placed **between** them and a block in the `heat_sources` tag. Defaults to the Hopper, and Create's Chute.
+- `compost_activators` - Blocks in this tag will slightly **accelerate the decomposition of Organic Compost**, if placed adjacent to it in a 3x3x3 area.
 - `unaffected_by_rich_soil` - Blocks in this tag will **not** be randomly boosted by Rich Soil when planted on it. Currently includes blocks where a boost would either be inconvenient or cause uncontrolled growth.
 
 ### Item
