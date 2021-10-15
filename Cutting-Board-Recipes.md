@@ -67,5 +67,6 @@ This page contains instructions on how to write a custom recipe for Farmer's Del
 
 **Optional:**
 * **sound:** An override for the sound event played when processing the item. Sometimes you may want an item to sound different than the default tool/block sounds when cutting. This is currently employed by all log-stripping recipes, to play the corresponding sound instead of wood-breaking.
+* **result/chance:** Specifies a chance, in percentage, for this item to drop when the recipe is processed. Range is between 0.0 and 1.0.
 
 ## Mechanics
