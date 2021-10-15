@@ -19,7 +19,7 @@
 
 ### Items
 - [[Knife|Knife]]
-- [[Milk Bottle|Milk-Bottle]]
+- [[Drinks|Drinks]]
 - [[Pet Foods|Pet-Foods]]
 
 ### Other
