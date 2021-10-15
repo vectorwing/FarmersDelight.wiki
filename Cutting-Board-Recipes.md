@@ -42,10 +42,13 @@ This page contains instructions on how to write a custom recipe for Farmer's Del
   },
   "result": [
     {
-      "item": "namespace:your_result_1"
+      "item": "namespace:your_result_1",
+      "count": 2
     },
     {
-      "item": "namespace:your_result_2"
+      "item": "namespace:your_result_2",
+      "count": 2,
+      "chance": 0.5
     }
   ],
   "sound": "namespace:sound.to.play"
