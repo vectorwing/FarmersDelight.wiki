@@ -1,4 +1,4 @@
-The **Skillet** is a weapon and portable food-cooking station, which can be operated by hand or as a block.
+The **Skillet** is a weapon and a portable food-cooking station, which can be operated by hand or as a block.
 
 ## Overview
 
@@ -13,6 +13,8 @@ Players are able to operate the Skillet by hand at any location if they're curre
 
 ### Block
 Players can sneak-use the skillet to **place it down** as a block. If placed above a valid heat source, it will be able to cook food items placed on it. The block form can hold on to a single stack of items, dropping them to the right side (handle pointing to the observer) when finished, requiring an item catcher to collect the items. Hoppers or [[Baskets|Basket]] are recommended.
+
+Skillets can be quickly mined by hand. The block will remember all of the item's traits, such as names, enchantments etc.
 
 ## Weapon
 
