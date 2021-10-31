@@ -25,7 +25,7 @@ We're always looking to translate the mod to different languages! As it's still 
 | **en-US** | ✴️ **Default** | Default with every release |
 | **pt-BR** | ✴️ **Default** | Default with every release (but feel free to suggest improvements!) |
 | **en_PT** | ✴️ **Default** | **Pirate Speak** - Written whenever I feel groggy. ;) |
-| **ca_ES** | 🔄 Partial | **VerdaPegasus** |
+| **ca_ES** | ✅ **Done** | **VerdaPegasus** |
 | **de-DE** | ✅ **Done** | **SebastianD334, Moralle, DaLumma** |
 | **es-AR** | 🔄 Partial | **Copied from es-ES** - Might have dialect inconsistencies |
 | **es-CL** | 🔄 Partial | **Copied from es-ES** - Might have dialect inconsistencies |
