@@ -39,12 +39,12 @@ We're always looking to translate the mod to different languages! As it's still 
 | **id_ID** | 🔄 Partial | **ArikHn** |
 | **it-IT** | 🔄 Partial | **simcosmico** |
 | **ja-JP** | 🔄 Partial | **FEMT1915, CKenJa** |
-| **ko-KR** | 🔄 Partial | **qkrehf2** |
+| **ko-KR** | ✅ **Done** | **qkrehf2** |
 | **pl-PL** | 🔄 Partial | **przemykomo, jogurciQ** |
 | **pt-PT** | 🔄 Partial | **axelrodii** |
 | **ru-RU** | ✅ **Done** | **GrayPix, Kanspirians, ksk-waqs, Dimagreg, Bytegm** |
 | **tr-TR** | 🔄 Partial | **Ali (whitelight3001)** |
-| **zh-CN** | 🔄 Partial | **WuzgXY-GitHub, TUsama, ChillirCR** |
+| **zh-CN** | ✅ **Done** | **WuzgXY-GitHub, TUsama, ChillirCR** |
 | **zh-TW** | 🔄 Partial | **Pancakes0228** |
 
 ### Development
