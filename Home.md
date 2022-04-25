@@ -19,13 +19,13 @@ We're always looking to translate the mod to different languages! As it's still 
 * ✅ **Done:** This lang is complete and up to date with the newest version. Feel free to suggest changes, though!
 * 🔄 **Partial:** This lang exists, but is currently missing lines from the latest updates. Use a JSON Diff tool to check!
 
-#### Current languages as of 0.5.1:
+#### Current languages as of 1.1.0:
 | Language | Status | Credits/Comments | 
 | --- | --- | --- |
 | **en-US** | ✴️ **Default** | Default with every release |
 | **pt-BR** | ✴️ **Default** | Default with every release (but feel free to suggest improvements!) |
 | **en_PT** | ✴️ **Default** | **Pirate Speak** - Written whenever I feel groggy. ;) |
-| **ca_ES** | ✅ **Done** | **VerdaPegasus** |
+| **ca_ES** | 🔄 Partial | **VerdaPegasus** |
 | **de-DE** | ✅ **Done** | **SebastianD334, Moralle, DaLumma** |
 | **es-AR** | 🔄 Partial | **Copied from es-ES** - Might have dialect inconsistencies |
 | **es-CL** | 🔄 Partial | **Copied from es-ES** - Might have dialect inconsistencies |
@@ -42,17 +42,18 @@ We're always looking to translate the mod to different languages! As it's still 
 | **ko-KR** | ✅ **Done** | **qkrehf2** |
 | **pl-PL** | 🔄 Partial | **przemykomo, jogurciQ** |
 | **pt-PT** | 🔄 Partial | **axelrodii** |
-| **ru-RU** | ✅ **Done** | **GrayPix, Kanspirians, ksk-waqs, Dimagreg, Bytegm** |
+| **ru-RU** | 🔄 Partial | **GrayPix, Kanspirians, ksk-waqs, Dimagreg, Bytegm** |
 | **tr-TR** | 🔄 Partial | **Ali (whitelight3001)** |
-| **zh-CN** | ✅ **Done** | **WuzgXY-GitHub, TUsama, ChillirCR** |
+| **zh-CN** | 🔄 Partial | **WuzgXY-GitHub, TUsama, ChillirCR** |
 | **zh-TW** | 🔄 Partial | **Pancakes0228** |
 
 ### Development
 
 If you'd like to help tackle issues or suggest improvements to the existing codebase, feel free to open a PR! Coding feedback is very appreciated. 
 
-* 1.17+ - Pending
-* **1.16.5** - 0.5.1 (Active)
+* **1.18.2 - 1.1.0 (Active)**
+* 1.17.1 - 1.0.2 (Discontinued)
+* 1.16.5 - 0.6.0 (Patches only)
 * 1.15.2 - 0.2.4 (Discontinued)
 
 ### Wiki Editing
