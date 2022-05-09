@@ -40,9 +40,11 @@ We're always looking to translate the mod to different languages! As it's still 
 | **it-IT** | 🔄 Partial | **simcosmico** |
 | **ja-JP** | 🔄 Partial | **FEMT1915, CKenJa** |
 | **ko-KR** | ✅ **Done** | **qkrehf2** |
+| **nl_NL** | ✅ **Done** | **Sv3r** |
 | **pl-PL** | 🔄 Partial | **przemykomo, jogurciQ** |
 | **pt-PT** | 🔄 Partial | **axelrodii** |
 | **ru-RU** | 🔄 Partial | **GrayPix, Kanspirians, ksk-waqs, Dimagreg, Bytegm** |
+| **sr_SP** | ✅ **Done** | **Smrtonosan** |
 | **tr-TR** | 🔄 Partial | **Ali (whitelight3001)** |
 | **zh-CN** | 🔄 Partial | **WuzgXY-GitHub, TUsama, ChillirCR** |
 | **zh-TW** | 🔄 Partial | **Pancakes0228** |
