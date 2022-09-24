@@ -5,6 +5,7 @@ This page contains instructions on how to write a custom recipe for Farmer's Del
 ```
 {
   "type": "farmersdelight:cooking",
+  "recipe_book_tab": "misc", // meals, drinks or misc
   "ingredients": [
     {
       "item": "namespace:your_item"
@@ -36,6 +37,8 @@ This page contains instructions on how to write a custom recipe for Farmer's Del
 **Optional:**
 * **container:** An override for the item's container. If specified, the Cooking Pot will hold the result, serving it only in the item specified here.
 * **cookingtime:** An override for the time taken, in ticks, for the meal to be prepared. Default is 200 ticks (10 seconds).
+* **recipe_book_tab:** Specifies which Recipe Book tab this recipe should appear in, on the Cooking Pot's GUI.
+  * Values: `meals`, `drinks`, `misc`
 
 ## Mechanics
 
