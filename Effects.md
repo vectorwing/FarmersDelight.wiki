@@ -2,7 +2,7 @@ Farmer's Delight introduces a few new status effects to Minecraft. This page exp
 
 ## Comfort
 
-When consuming meals considered **soups or stews**, players will be given the **Comfort** effect for a varying amout of time.
+When consuming meals contained in **bowls**, players will be given the **Comfort** effect for a varying amout of time.
 
 ![Comfort](https://user-images.githubusercontent.com/5566692/235523200-91aea71d-1330-447f-865f-f481f372c797.png)
 
@@ -10,7 +10,7 @@ Comfort allows the player to maintain natural regeneration even if they're too h
 
 ## Nourishment
 
-When consuming **plated (large) meals**, players will be given the **Nourishment** effect for a varying amount of time.
+When consuming meals contained in **plates**, players will be given the **Nourishment** effect for a varying amount of time.
 
 ![Nourishment](https://user-images.githubusercontent.com/5566692/235523231-c172da50-b8c6-4b55-b80c-0fcc10615eac.png)
 
