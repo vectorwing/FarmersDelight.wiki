@@ -4,15 +4,15 @@ Farmer's Delight introduces a few new status effects to Minecraft. This page exp
 
 When consuming meals considered **soups or stews**, players will be given the **Comfort** effect for a varying amout of time.
 
-Comfort makes players immune to cold (**Slowness**) and sickness (**Hunger** and **Weakness**). When first applied, these effects are immediately removed from the player, and cannot be reapplied by any means (not even commands) until Comfort wears off.
+![Comfort](https://user-images.githubusercontent.com/5566692/235523200-91aea71d-1330-447f-865f-f481f372c797.png)
 
-The effect represents the warm feeling of wintry foods, which are often given to sick people to help them recover, as they're usually easier on the stomach and full of nutrients.
-
-Comfort can be given by external food items by adding them to the `comfort_foods` tag. Currently, the tag includes vanilla bowl foods, so make sure to give them a shot!
+Comfort allows the player to maintain natural regeneration even if they're too hungry to do so normally. This is indicated by a **silver sheen** scrolling over the health meter.
 
 ## Nourishment
 
 When consuming **plated (large) meals**, players will be given the **Nourishment** effect for a varying amount of time.
+
+![Nourishment](https://user-images.githubusercontent.com/5566692/235523231-c172da50-b8c6-4b55-b80c-0fcc10615eac.png)
 
 Nourishment prevents players from losing hunger or saturation through exhausting actions, such as running, jumping and attacking mobs. This effectively extends the hunger bar beyond its saturation limit, delaying the time before players need to eat again.
 
