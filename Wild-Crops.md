@@ -4,6 +4,8 @@
 
 Wild Crops spawn occasionally in nature at different biomes and climates. Since they're wild, a patch may not be very edible or fruitful, but will usually yield a single seed or plantable when broken. Rarely, seed-bearing wild crops may drop a unit of edible produce. You can also shear the patch to relocate it as decoration.
 
+If Bone Meal is used in a wild crop, it will proliferate in the vicinity a bit, allowing players to obtain more of them. Wild Rice, however, will occasionally drop duplicates, similar to other tall flowers.
+
 ![Wild Crops](https://i.imgur.com/1bKoLut.png)
 
 #### Beaches:
