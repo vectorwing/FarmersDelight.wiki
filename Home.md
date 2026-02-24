@@ -2,7 +2,7 @@ Welcome to the **Farmer's Delight** wiki!
 
 Here you can find some general information about the mod: how its mechanics work, how to customize it, how to contribute to the project etc. This wiki is updated regularly as new things happen, so keep an eye out!
 
-## Disclaimer
+### Disclaimer
 
 This wiki, unless otherwise stated, always refers to the latest version of the mod. If you're arriving from an earlier version, or from a modpack, keep in mind details may have changed since then, or customized to a different form of gameplay.
 
@@ -48,14 +48,6 @@ We're always looking to translate the mod to different languages! As it's still 
 | **tr-TR** | 🔄 Partial | **Ali (whitelight3001)** |
 | **zh-CN** | 🔄 Partial | **WuzgXY-GitHub, TUsama, ChillirCR** |
 | **zh-TW** | 🔄 Partial | **Pancakes0228** |
-
-### Development
-
-If you'd like to help tackle issues or suggest improvements to the existing codebase, feel free to open a PR! Coding feedback is very appreciated. 
-
-* **1.21.1 - 1.2.10 (Active)**
-* 1.20.1 - 1.2.10 (Secondary)
-* 1.19 and below (Discontinued)
 
 ### Wiki Editing
 
