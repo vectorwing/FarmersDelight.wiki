@@ -23,7 +23,7 @@ Farmer's Delight utilizes a rough form of semantic versioning:
   - Players are expected to begin new instances when updating to a new major version, or risk losing blocks, items, builds and other types of gameplay progress. However, it should not crash or softlock worlds.
   - Add-ons will need to update to support a new major version.
 - **Minor (Y)**: New features, code refactors with fallback implementations and changes which may break add-ons or mod integrations.
-  - Minor releases are usually **backwards compatible**, but may break saves in recoverable ways
+  - Minor releases are usually **backwards compatible**, but may break saves in recoverable ways.
   - Add-ons will likely need to update to support a new minor release.
 - **Patch (Z)**: Non-breaking updates and fixes. No new content (such as block and item registries) is added.
   - Patches are safe to update to and rollback from, and won't break saves in any way if possible. Add-ons will still work with them.
@@ -36,9 +36,10 @@ Farmer's Delight utilizes a rough form of semantic versioning:
 The repository contains a few types of branches:
 - **Main branches** hold the current working code for each respective Minecraft version, and are named after them.
   - Examples: `1.19.2`, `1.20`, `1.21`
-- **Major/minor update branches** are prefixed with `dev/[update-version]` or `dev-[mc-version]/[update-version]`.
+- **Update branches** are prefixed with `dev/[update-version]` or `dev-[mc-version]/[update-version]`.
   - Examples: `dev/1.3`, `dev-1.21/1.3`
   - Ideally, there is only ever one of these at any given time per version.
+  - **Patch versions** are committed directly to the main branch, and do not contain their own update branch.
 - **Feature branches** are prefixed with `feature-[mc-version]/`, and end with the new feature's name. Assume they are meant for the active `dev` branch.
   - Examples: `feature-1.20/new-workstation`
 
