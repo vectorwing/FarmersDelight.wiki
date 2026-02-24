@@ -6,11 +6,11 @@ Here you can find some general information about the mod: how its mechanics work
 
 This wiki, unless otherwise stated, always refers to the latest version of the mod. If you're arriving from an earlier version, or from a modpack, keep in mind details may have changed since then, or customized to a different form of gameplay.
 
-## Contributing
+## Contributors
 
-If you'd like to contribute to the project, here's some info to help you out!
+If you'd like to contribute to the project, I recommend reading the [[Code Contributors]] page for more information.
 
-### Translations
+## Translations
 
 We're always looking to translate the mod to different languages! As it's still under development, things may change or be incremented rapidly, meaning translations may not always be able to keep up. Regardless, any effort is appreciated! It's an honor to receive translations, and if you need any help regarding naming and phrasing context, feel free to drop a PR or a message!
 
