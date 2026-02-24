@@ -53,10 +53,9 @@ We're always looking to translate the mod to different languages! As it's still 
 
 If you'd like to help tackle issues or suggest improvements to the existing codebase, feel free to open a PR! Coding feedback is very appreciated. 
 
-* **1.18.2 - 1.1.0 (Active)**
-* 1.17.1 - 1.0.2 (Discontinued)
-* 1.16.5 - 0.6.0 (Patches only)
-* 1.15.2 - 0.2.4 (Discontinued)
+* **1.21.1 - 1.2.10 (Active)**
+* 1.20.1 - 1.2.10 (Secondary)
+* 1.19 and below (Discontinued)
 
 ### Wiki Editing
 
