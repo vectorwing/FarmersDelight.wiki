@@ -5,7 +5,7 @@ This page contains instructions on how to write a custom recipe for Farmer's Del
 ```
 {
   "type": "farmersdelight:cooking",
-  "recipe_book_tab": "misc", // meals, drinks or misc
+  "recipe_book_tab": "misc",
   "ingredients": [
     {
       "item": "namespace:your_item"
